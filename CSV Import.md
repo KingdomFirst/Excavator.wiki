@@ -1,4 +1,3 @@
-# CSV Component
 
 STATUS: Draft  
 

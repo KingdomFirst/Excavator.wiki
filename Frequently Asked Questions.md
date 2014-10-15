@@ -1,4 +1,3 @@
-# Frequently Asked Questions
 
 What about empty values, such as an empty Prefix (Title) field?  Do I need to put NULL, or leave the field blank?
 

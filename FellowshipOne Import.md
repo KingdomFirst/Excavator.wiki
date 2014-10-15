@@ -1,4 +1,3 @@
-# FellowshipOne Component
 
 STATUS: Draft  
 
