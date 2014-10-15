@@ -11,8 +11,8 @@ The following things are not catered for by the CSV import function:
 ## How to prepare your files for import
 
 Prepare the following files for import:
-Family.csv  
-Individual.csv  
+* Family.csv  
+* Individual.csv  
 
 Families listed in the family.csv file will be added to Group table in the Rock database as family groups.
 Individuals listed in the individual.csv file will be added to the Person table in the Rock database as individuals.
