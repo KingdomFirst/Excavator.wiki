@@ -1,15 +1,14 @@
-
 # CSV import
 This documentation applies to the import of data into Rock using CSV (comma separated value) files.  These are text files where columns of data are separated by commas.  These files can be prepared in Excel, and saved in CSV format, or they can be prepared in any text editor.
 
-# What can be imported
+## What can be imported
 
 
-# What CSV import does not cover (at this stage)
+## What CSV import does not cover (at this stage)
 
 The following things are not catered for by the CSV import function:
 
-# How to prepare your files for import
+## How to prepare your files for import
 
 Prepare the following files for import:
 Family.csv
@@ -28,7 +27,7 @@ Follow these steps to check that Rock is loaded with all the values you need:
 
 Put your files here, ready for upload:  (your upload directory)
 
-# How to Import your CSV files
+## How to Import your CSV files
 
 Take a backup of your database so you can roll back if you need to.
 
@@ -42,5 +41,5 @@ Run the Rock Excavator by following these steps:
 5.	Point to the directory where you have your Family.csv and Individual.csv files saved.
 6.	Press ‘Import.’
 
-# What to do if something goes wrong
+## What to do if something goes wrong
 
