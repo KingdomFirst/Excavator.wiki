@@ -1,18 +1,36 @@
-# CSV import
-  
+# CSV Component
+
 STATUS: Draft  
-  
+
 This documentation applies to the import of data into Rock using CSV (comma separated value) files.  These are text files where columns of data are separated by commas.  These files can be prepared in Excel, and saved in CSV format, or they can be prepared in any text editor.
 
-## What can be imported
+## Links
+- Section headers
+- Template files
 
+## What's Currently Supported?
+- We currently support the following:
+ Individual data
+ Custom attributes
+ Family relationships
+ Visitor relationships
+ Household locations
 
-## What CSV import does not cover (at this stage)
+## What's In Development?
+- TODO: document what we plan to support
 
-The following things are not catered for by the CSV import function:
+## What Won't Be Covered?
+- TODO: document what won't be covered
 
-## How to prepare your files for import
+## Individual Information
+- TODO: document all fields from Individual.csv, including possible values
 
+## Family Information
+- TODO: document all fields from Family.csv, including possible values
+
+## Import Notes & Tips
+
+------------------------------------------------------------------------------------------
 Prepare the following files for import:
 * Family.csv  
 * Individual.csv  
@@ -23,37 +41,37 @@ Individuals listed in the individual.csv file will be added to the Person table 
 
 Make sure these files have the following structures:
 
-### family.csv   
+### family.csv
 * FamilyId int  
 * FamilyName string  
 
 ### individual.csv
- 
+
  /* This is the definition of the csv format for the individual.csv file:  
 FamilyId,FamilyName,MemberId,Prefix,FirstName,NickName,MiddleName,LastName,Suffix,FormerName,FamilyRole,
 MaritalStatus,ConnectionStatus,RecordStatus,HomePhone,MobilePhone,WorkPhone,Email,SecondaryEmail,
 IsEmailActive,SMS Allowed?,Bulk Email Allowed?,Gender,Age,DateOfBirth,MembershipDate,
 SalvationDate,BaptismDate,AnniversaryDate,FirstVisit,LastUpdated,PreviousChurch,Occupation,
-Employer,School,General Note,MedicalNote,Security Note 
-  
+Employer,School,General Note,MedicalNote,Security Note
+
 ?? Some minor changes compared with the following list.  
 ?? Is the order important?  
 ?? NOTE: Your CSV file MUST have a column header line, and the columns MUST be in the following order:
-  
+
 PersonId int  
 FamilyId int  
 FamilyName string --for when there is no separate family  
-  
+
 ?? PersonId string    OR   MemberId  string  ??  
 ?? Prefix string  
-  
+
 FirstName string  
 NickName string  
-  
+
 ?? MiddleName string  
-  
+
 LastName string  
-  
+
 ?? Suffix string  See Note *  
 ?? FormerName string  
 
@@ -65,7 +83,7 @@ DateOfBirth string (parses to date - use the following date format: MM/DD/YYYY)
 Gender string (m/male f/female)  
 Prefix string See Note *  
 Suffix string See Note *  
-MaritalStatus string See Note *   
+MaritalStatus string See Note *
 FamilyRole string See Note *  
 ConnectionStatus string See Note *  
 RecordStatus string  
@@ -128,22 +146,3 @@ private const int Twitter = 40;
 
 Follow these steps to check that Rock is loaded with all the values you need:  
 ?? -	Instructions on extracting values from the db, and how to transfer these to Excel, and how to use VLOOKUP to check each column and find any missing values…  
-
-Put your files here, ready for upload:  (your upload directory)  
-
-## How to Import your CSV files
-
-Take a backup of your database so you can roll back if you need to.  
-  
-Download and install the Rock Excavator by following these steps:  
-1.	Go to …  
-2.	Download …  
-3.	Unzip …  
-  
-Run the Rock Excavator by following these steps:  
-4.	Run …  
-5.	Point to the directory where you have your Family.csv and Individual.csv files saved.  
-6.	Press ‘Import.’  
-  
-## What to do if something goes wrong
-
