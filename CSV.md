@@ -14,27 +14,28 @@ Prepare the following files for import:
 * Family.csv  
 * Individual.csv  
 
-Families listed in the family.csv file will be added to Group table in the Rock database as family groups.
+Families listed in the family.csv file will be added to Group table in the Rock database as family groups.  
+
 Individuals listed in the individual.csv file will be added to the Person table in the Rock database as individuals.
 
 Make sure these files have the following structures:
 
 ### family.csv   
-FamilyId int  
-FamilyName string  
+* FamilyId int  
+* FamilyName string  
 
 ### individual.csv
-PersonId int  
-FamilyId int  
-FamilyName string --for when there is no separate family  
-FirstName string  
-NickName string  
-LastName string  
-Email string  
-IsEmailActive string (true/false)  
-DateOfBirth string (parses to date - use the following date format: MM/DD/YYYY)  
-Gender string (m/male f/female)  
-Prefix string See Note *  
+* PersonId int  
+* FamilyId int  
+* FamilyName string --for when there is no separate family  
+* FirstName string  
+* NickName string  
+* LastName string  
+* Email string  
+* IsEmailActive string (true/false)  
+* DateOfBirth string (parses to date - use the following date format: MM/DD/YYYY)  
+* Gender string (m/male f/female)  
+* Prefix string See Note *  
 Suffix string See Note *  
 MaritalStatus string See Note *   
 FamilyRole string See Note *  
