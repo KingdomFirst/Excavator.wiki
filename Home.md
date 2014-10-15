@@ -1,6 +1,6 @@
 ## Welcome to Excavator!
 
-
+(https://raw.githubusercontent.com/wiki/newspring/excavator/excavator.jpg)
 
 Excavator converts data into [Rock RMS](http://www.rockrms.com/) from other church management systems.
 
