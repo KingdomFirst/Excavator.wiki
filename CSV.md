@@ -62,17 +62,17 @@ Put your files here, ready for upload:  (your upload directory)
 
 ## How to Import your CSV files
 
-Take a backup of your database so you can roll back if you need to.
-
-Download and install the Rock Excavator by following these steps:
-1.	Go to …
-2.	Download …
-3.	Unzip …
-
-Run the Rock Excavator by following these steps:
-4.	Run …
-5.	Point to the directory where you have your Family.csv and Individual.csv files saved.
-6.	Press ‘Import.’
-
+Take a backup of your database so you can roll back if you need to.  
+  
+Download and install the Rock Excavator by following these steps:  
+1.	Go to …  
+2.	Download …  
+3.	Unzip …  
+  
+Run the Rock Excavator by following these steps:  
+4.	Run …  
+5.	Point to the directory where you have your Family.csv and Individual.csv files saved.  
+6.	Press ‘Import.’  
+  
 ## What to do if something goes wrong
 
