@@ -28,28 +28,39 @@ Make sure these files have the following structures:
  
  /* This is the definition of the csv format for the individual.csv file:  
 FamilyId,FamilyName,MemberId,Prefix,FirstName,NickName,MiddleName,LastName,Suffix,FormerName,FamilyRole,
-* MaritalStatus,ConnectionStatus,RecordStatus,HomePhone,MobilePhone,WorkPhone,Email,SecondaryEmail,
-* IsEmailActive,SMS Allowed?,Bulk Email Allowed?,Gender,Age,DateOfBirth,MembershipDate,
-* SalvationDate,BaptismDate,AnniversaryDate,FirstVisit,LastUpdated,PreviousChurch,Occupation,
-* Employer,School,General Note,MedicalNote,Security Note 
-
-?? Some minor changes compared with the following list.  Is the order important?
-
-* PersonId int  
-* FamilyId int  
-* FamilyName string --for when there is no separate family  
+MaritalStatus,ConnectionStatus,RecordStatus,HomePhone,MobilePhone,WorkPhone,Email,SecondaryEmail,
+IsEmailActive,SMS Allowed?,Bulk Email Allowed?,Gender,Age,DateOfBirth,MembershipDate,
+SalvationDate,BaptismDate,AnniversaryDate,FirstVisit,LastUpdated,PreviousChurch,Occupation,
+Employer,School,General Note,MedicalNote,Security Note 
+  
+?? Some minor changes compared with the following list.  
+?? Is the order important?  
+?? NOTE: Your CSV file MUST have a column header line, and the columns MUST be in the following order:
+  
+PersonId int  
+FamilyId int  
+FamilyName string --for when there is no separate family  
   
 ?? PersonId string    OR   MemberId  string  ??  
 ?? Prefix string  
   
-* FirstName string  
-* NickName string  
-* LastName string  
-* Email string  
-* IsEmailActive string (true/false)  
-* DateOfBirth string (parses to date - use the following date format: MM/DD/YYYY)  
-* Gender string (m/male f/female)  
-* Prefix string See Note *  
+FirstName string  
+NickName string  
+  
+?? MiddleName string  
+  
+LastName string  
+  
+?? Suffix string  See Note *  
+?? FormerName string  
+
+?? Haven't checked past here.
+
+Email string  
+IsEmailActive string (true/false)  
+DateOfBirth string (parses to date - use the following date format: MM/DD/YYYY)  
+Gender string (m/male f/female)  
+Prefix string See Note *  
 Suffix string See Note *  
 MaritalStatus string See Note *   
 FamilyRole string See Note *  
