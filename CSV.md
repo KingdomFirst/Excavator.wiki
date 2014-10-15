@@ -14,16 +14,48 @@ Prepare the following files for import:
 Family.csv
 Individual.csv
 
-Make sure your files have the following structures:
+Families listed in the family.csv file will be added to Group table in the Rock database as family groups.
+Individuals listed in the individual.csv file will be added to the Person table in the Rock database as individuals.
 
-Make sure that you have all the Attribute settings configured in your database.  This includes checking the following values
--	Titles
--	Blah blah blah
--	Extended Attributes
-o	….
+Make sure these files have the following structures:
+
+### family.csv 
+FamilyId int
+FamilyName string
+
+### individual.csv
+PersonId int
+FamilyId int
+FamilyName string --for when there is no separate family
+FirstName string
+NickName string
+LastName string
+Email string
+IsEmailActive string (true/false)
+DateOfBirth string (parses to date - use the following date format: MM/DD/YYYY)
+Gender string (m/male f/female)
+Prefix string See Note *
+Suffix string See Note *
+MaritalStatus string See Note *
+FamilyRole string See Note *
+ConnectionStatus string See Note *
+RecordStatus string
+Campus string
+MembershipDate string (parses to date - use the following date format: MM/DD/YYYY)
+BaptismDate string (parses to date - use the following date format: MM/DD/YYYY)
+FirstVisit string (parses to date - use the following date format: MM/DD/YYYY)
+PreviousChurch string
+Employer string
+Position string
+School string
+
+?? Where is Title?
+?? Is the above list complete?
+
+* Note: before import, be sure to enter matching Prefix, Suffix, MaritalStatus, FamilyRole, ConnectionStatus Attribute values to your database so they match up on import.  If you don't do this, this will happen: ...
 
 Follow these steps to check that Rock is loaded with all the values you need:
--	Instructions on extracting values from the db, and how to transfer these to Excel, and how to use VLOOKUP to check each column and find any missing values…
+?? -	Instructions on extracting values from the db, and how to transfer these to Excel, and how to use VLOOKUP to check each column and find any missing values…
 
 Put your files here, ready for upload:  (your upload directory)
 
