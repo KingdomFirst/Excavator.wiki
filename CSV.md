@@ -25,9 +25,23 @@ Make sure these files have the following structures:
 * FamilyName string  
 
 ### individual.csv
+ 
+ /* This is the definition of the csv format for the individual.csv file:  
+FamilyId,FamilyName,MemberId,Prefix,FirstName,NickName,MiddleName,LastName,Suffix,FormerName,FamilyRole,
+* MaritalStatus,ConnectionStatus,RecordStatus,HomePhone,MobilePhone,WorkPhone,Email,SecondaryEmail,
+* IsEmailActive,SMS Allowed?,Bulk Email Allowed?,Gender,Age,DateOfBirth,MembershipDate,
+* SalvationDate,BaptismDate,AnniversaryDate,FirstVisit,LastUpdated,PreviousChurch,Occupation,
+* Employer,School,General Note,MedicalNote,Security Note 
+
+?? Some minor changes compared with the following list.  Is the order important?
+
 * PersonId int  
 * FamilyId int  
 * FamilyName string --for when there is no separate family  
+  
+?? PersonId string    OR   MemberId  string  ??  
+?? Prefix string  
+  
 * FirstName string  
 * NickName string  
 * LastName string  
@@ -49,6 +63,49 @@ PreviousChurch string
 Employer string  
 Position string  
 School string  
+
+private const int FamilyId = 0;
+private const int FamilyName = 1;
+private const int PersonId = 2;
+private const int Prefix = 3;
+private const int FirstName = 4;
+private const int NickName = 5;
+private const int MiddleName = 6;
+private const int LastName = 7;
+private const int Suffix = 8;
+private const int FormerName = 9;
+private const int FamilyRole = 10;
+private const int MaritalStatus = 11;
+private const int ConnectionStatus = 12;
+private const int RecordStatus = 13;
+private const int HomePhone = 14;
+private const int MobilePhone = 15;
+private const int WorkPhone = 16;
+private const int AllowSMS = 17;
+private const int Email = 18;
+private const int SecondaryEmail = 19;
+private const int IsEmailActive = 20;
+private const int AllowBulkEmail = 21;
+private const int Gender = 22;
+private const int Age = 23;
+private const int DateOfBirth = 24;
+private const int MembershipDate = 25;
+private const int SalvationDate = 26;
+private const int BaptismDate = 27;
+private const int Anniversary = 28;
+private const int FirstVisit = 29;
+private const int LastUpdated = 30;
+private const int PreviousChurch = 31;
+private const int Occupation = 32;
+private const int Employer = 33;
+private const int School = 34;
+private const int GeneralNote = 35;
+private const int MedicalNote = 36;
+private const int SecurityNote = 37;
+private const int Facebook = 38;
+private const int Instagram = 39;
+private const int Twitter = 40;
+
 
 ?? Where is Title?  
 ?? Is the above list complete?  
