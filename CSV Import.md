@@ -5,11 +5,11 @@ This documentation applies to the import of data into Rock using CSV (comma sepa
 ## Links
 [What's Currently Supported?](#WhatIsSupported)  
 [What's In Development?](#WhatIsInDevelopment)   
-[What Won't Be Covered?](#WhatWontBeCovered)
-[Individual Information](#IndividualInformation)
-[Family Information](#FamilyInformation)
-[Import Notes & Tips](#Notes)
-
+[What Won't Be Covered?](#WhatWontBeCovered)  
+[Individual Information](#IndividualInformation)  
+[Family Information](#FamilyInformation)  
+[Import Notes & Tips](#Notes)  
+  
 - Template files
 
 ## <a name="WhatIsSupported"></a>What's Currently Supported?
