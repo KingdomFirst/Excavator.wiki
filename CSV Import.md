@@ -33,6 +33,28 @@ This documentation applies to the import of data into Rock using CSV (comma sepa
 ## <a name="FamilyInformation"></a>Family Information
 - TODO: document all fields from Family.csv, including possible values
 
+
+Families listed in the family.csv file will be added to Group table in the Rock database as family groups.  
+The Family table should have be in this format:  
+
+### Family.csv
+* FamilyId int  
+* FamilyName string  
+* Campus string
+* Address string
+* Address2 string
+* City string
+* State string - Must be a valid state for the country
+* ZipCode string
+* Country string - Must be a valid country code
+* SecondaryAddress string
+* SecondaryAddress2 string
+* SecondaryCity string
+* SecondaryState string
+* SecondaryZipCode string
+* SecondaryCountry string
+
+
 ## <a name="Notes"></a>Import Notes & Tips
 
 ------------------------------------------------------------------------------------------
