@@ -7,6 +7,7 @@ This documentation applies to the import of data into Rock using CSV (comma sepa
 [What's Currently Supported?](#WhatIsSupported)  
 [What's In Development?](#WhatIsInDevelopment)   
 [What Won't Be Covered?](#WhatWontBeCovered)  
+[General Import Rules](#GeneralImportRules)
 [Individual Information](#IndividualInformation)  
 [Family Information](#FamilyInformation)  
 [Import Notes & Tips](#Notes)  
@@ -33,7 +34,9 @@ The following general import rules apply:
 * Your CSV files must have a column header line.
 * Columns headers must be exactly as shown below.
 * Columns must be in the exact order shown below.
-* 
+* The column header name and the order of columns for Individual custom attributes is not important.  The name of the column must match to the name of a defined Person Attribute.  If there is no corresponding Person Attribute name the column will be ignored.
+* FamilyId must be a unique identifier.
+* PersonId must be a unique identifier.
 
 ## <a name="IndividualInformation"></a>Individual Information
 - TODO: document all fields from Individual.csv, including possible values
