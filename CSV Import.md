@@ -33,6 +33,9 @@ The following general import rules apply:
 * Columns that are attribute values must have valid values in your Rock database already.  For example, all the values in Campus, Prefix, Marital Status, State, Country must already be loaded in Rock.
 * Your CSV files must have a column header line.
 * Columns headers must be exactly as shown below.
+
+?? OR: Column headers names do not need to match exactly: the column order is what's important.
+
 * Columns must be in the exact order shown below.
 * The column header name and the order of columns for Individual custom attributes is not important.  The name of the column must match to the name of a defined Person Attribute.  If there is no corresponding Person Attribute name the column will be ignored.
 * FamilyId must be a unique identifier.
