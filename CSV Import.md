@@ -16,7 +16,7 @@ This documentation applies to the import of data into Rock using CSV (comma sepa
 ## <a name="WhatIsSupported"></a>What's Currently Supported?
 - We currently support the following:  
  Individual data  
- Custom attributes  
+ Custom attributes for individuals  
  Family relationships  
  Visitor relationships  
  Household locations  
@@ -27,32 +27,44 @@ This documentation applies to the import of data into Rock using CSV (comma sepa
 ## <a name="WhatWontBeCovered"></a>What Won't Be Covered?
 - TODO: document what won't be covered
 
+## <a name="GeneralImportRules"></a>General Import Rules
+The following general import rules apply:
+* Columns that are attribute values must have valid values in your Rock database already.  For example, all the values in Campus, Prefix, Marital Status, State, Country must already be loaded in Rock.
+* Your CSV files must have a column header line.
+* Columns headers must be exactly as shown below.
+* Columns must be in the exact order shown below.
+* 
+
 ## <a name="IndividualInformation"></a>Individual Information
 - TODO: document all fields from Individual.csv, including possible values
+
+
+?? Notes:
+* The SMS flag for the Mobile number will be turned on by default.
+* Email Allowed flag will be turned on by default.
 
 ## <a name="FamilyInformation"></a>Family Information
 - TODO: document all fields from Family.csv, including possible values
 
-
-Families listed in the family.csv file will be added to Group table in the Rock database as family groups.  
-The Family table should have be in this format:  
+Families listed in the family.csv file will be added to the Group table in the Rock database as family groups.  
+The Family.csv file should have be in this format:  
 
 ### Family.csv
-* FamilyId int  
+* FamilyId int           ?? int or string?
 * FamilyName string  
-* Campus string
+* Campus string - Must be a valid Rock Campus, e.g. Main Campus
 * Address string
 * Address2 string
 * City string
 * State string - Must be a valid state for the country
 * ZipCode string
-* Country string - Must be a valid country code
+* Country string - Must be a valid Rock country code, e.g. US
 * SecondaryAddress string
 * SecondaryAddress2 string
 * SecondaryCity string
-* SecondaryState string
+* SecondaryState string - Must be a valid state for the country
 * SecondaryZipCode string
-* SecondaryCountry string
+* SecondaryCountry string - Must be a valid Rock country code, e.g. US
 
 
 ## <a name="Notes"></a>Import Notes & Tips
@@ -83,15 +95,15 @@ Employer,School,General Note,MedicalNote,Security Note
 
 ?? Some minor changes compared with the following list.  
 ?? Is the order important?  
-?? NOTE: Your CSV file MUST have a column header line, and the columns MUST be in the following order:
+?? NOTE: 
 
-PersonId int  
-FamilyId int  
-FamilyName string --for when there is no separate family  
+PersonId int           ?? int or string?
+FamilyId int           ?? int or string?
+FamilyName string --for when there is no separate family, this will be used as the Family name
 
 ?? PersonId string    OR   MemberId  string  ??  
-?? Prefix string  
 
+Prefix string  - Punctuation will be ignored.  Mr and Mr. will be treated the same.
 FirstName string  
 NickName string  
 
