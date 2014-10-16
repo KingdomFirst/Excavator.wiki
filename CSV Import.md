@@ -3,8 +3,13 @@ STATUS: Draft
 This documentation applies to the import of data into Rock using CSV (comma separated value) files.  These are text files where columns of data are separated by commas.  These files can be prepared in Excel, and saved in CSV format, or they can be prepared in any text editor.
 
 ## Links
-- Section headers
-[What's Currently Supported?](#WhatIsSupported)
+[What's Currently Supported?](#WhatIsSupported)  
+[What's In Development?](#WhatIsInDevelopment)   
+[What Won't Be Covered?](#WhatWontBeCovered)
+[Individual Information](#IndividualInformation)
+[Family Information](#FamilyInformation)
+[Import Notes & Tips](#Notes)
+
 - Template files
 
 ## <a name="WhatIsSupported"></a>What's Currently Supported?
@@ -15,19 +20,19 @@ This documentation applies to the import of data into Rock using CSV (comma sepa
  Visitor relationships
  Household locations
 
-## What's In Development?
+## <a name="WhatIsInDevelopment"></a>What's In Development?
 - TODO: document what we plan to support
 
-## What Won't Be Covered?
+## <a name="WhatWontBeCovered"></a>What Won't Be Covered?
 - TODO: document what won't be covered
 
-## Individual Information
+## <a name="IndividualInformation"></a>Individual Information
 - TODO: document all fields from Individual.csv, including possible values
 
-## Family Information
+## <a name="FamilyInformation"></a>Family Information
 - TODO: document all fields from Family.csv, including possible values
 
-## Import Notes & Tips
+## <a name="Notes"></a>Import Notes & Tips
 
 ------------------------------------------------------------------------------------------
 Prepare the following files for import:
