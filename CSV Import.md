@@ -46,22 +46,22 @@ The following general import rules apply:
 ## <a name="IndividualInformation"></a>Individual Information
 - TODO: document all fields from Individual.csv, including possible values
 
-PersonId int           ?? int or string?
-FamilyId int           ?? int or string?
+The Individual.csv file should have the following structure:
+
+PersonId int            
+FamilyId int         
 FamilyName string   - For when there is no separate family, this will be used as the Family name
-Prefix string  - Punctuation will be ignored: Mr and Mr. will be treated the same.  Rock Defined Type - Title.
+Prefix string  - Punctuation will be ignored: Mr and Mr. will be treated the same.  Rock Defined Type - Title.  
 FirstName string  
 NickName string  
 MiddleName string  
 LastName string  
 Suffix string  See Note *  Rock Defined Type - Suffix.
 FormerName string    -  ?? Where does this get saved to ?
-FamilyRole string     - See Note *.  Rock Defined Type - 
-?? Haven't checked past here.
-
+FamilyRole string     - See Note *.  Either Adult or Child.     ?? Visitor?
 Email string  
 IsEmailActive string (true/false)  
-DateOfBirth string (parses to date - use the following date format: MM/DD/YYYY)  
+DateOfBirth string (parses to date - use the following date format: MM/DD/YYYY)      ?? Date format?
 Gender string (m/male f/female)  
 Prefix string See Note *  
 Suffix string See Note *  
