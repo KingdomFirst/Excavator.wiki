@@ -59,13 +59,20 @@ LastName string
 Suffix string  See Note *  Rock Defined Type - Suffix.
 FormerName string    -  ?? Where does this get saved to ?
 FamilyRole string     - See Note *.  Either Adult or Child.     ?? Visitor?
+MaritalStatus string See Note *    Rock Defined Type - Marital Status
+ConnectionStatus string   - See Note *.  Rock Defined Type - Connection Status
+RecordStatus string   - See Note *.  Rock Defined Type - Record Status
+
+TODO: remainder columns
+
 Email string  
 IsEmailActive string (true/false)  
 DateOfBirth string (parses to date - use the following date format: MM/DD/YYYY)      ?? Date format?
-Gender string (m/male f/female)  
+Gender string (m/male f/female) 
+ 
 Prefix string See Note *  
 Suffix string See Note *  
-MaritalStatus string See Note *
+
 FamilyRole string See Note *  
 ConnectionStatus string See Note *  
 RecordStatus string  
