@@ -16,11 +16,11 @@ This documentation applies to the import of data into Rock using CSV (comma sepa
 
 ## <a name="WhatIsSupported"></a>What's Currently Supported?
 - We currently support the following:  
- Individual data  
- Custom attributes for individuals  
- Family relationships  
- Visitor relationships  
- Household locations  
+- Individual data  
+- Custom attributes for individuals  
+- Family relationships  
+- Visitor relationships  
+- Household locations  
 
 ## <a name="WhatIsInDevelopment"></a>What's In Development?
 - TODO: document what we plan to support
