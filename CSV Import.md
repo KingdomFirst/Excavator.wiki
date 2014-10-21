@@ -5,13 +5,13 @@ This documentation applies to the import of data into Rock using CSV (comma sepa
 
 ## Links
 [What's Currently Supported?](#WhatIsSupported)  
-[What's In Development?](#WhatIsInDevelopment)   
+[What's In Development?](#WhatIsInDevelopment)
 [What Won't Be Covered?](#WhatWontBeCovered)  
 [General Import Rules](#GeneralImportRules)  
 [Individual Information](#IndividualInformation)  
 [Family Information](#FamilyInformation)  
 [Import Notes & Tips](#Notes)  
-  
+
 - Template files
 
 ## <a name="WhatIsSupported"></a>What's Currently Supported?
@@ -30,14 +30,10 @@ This documentation applies to the import of data into Rock using CSV (comma sepa
 
 ## <a name="GeneralImportRules"></a>General Import Rules
 The following general import rules apply:
-* Columns that are attribute values must have valid values in your Rock database already.  For example, all the values in Campus, Prefix, Marital Status, State, Country must already be loaded in Rock.
-* Your CSV files must have a column header line.
-* Columns headers must be exactly as shown below.
-
-?? OR: Column headers names do not need to match exactly: the column order is what's important.
-
+* Your CSV file must have a column header line.
 * Columns must be in the exact order shown below.
-* The column header name and the order of columns for Individual custom attributes is not important.  The name of the column must match to the name of a defined Person Attribute.  If there is no corresponding Person Attribute name the column will be ignored.
+* Pre-defined attributes have a set of values in Rock; for example, Prefix, Marital Status, State, Country.  If you have additional values in your data, you should add them to the default list before starting the import.
+* Custom attributes will be added to the appropriate person.  If the person attribute does not exist, it will be created with the header name.
 * FamilyId must be a unique identifier.
 * PersonId must be a unique identifier.
 * Dates must be in this format: MM/DD/YYYY.  The separate must be a "/".
@@ -46,11 +42,11 @@ The following general import rules apply:
 ## <a name="IndividualInformation"></a>Individual Information
 - TODO: document all fields from Individual.csv, including possible values
 
-The Individual.csv file should have the following structure:
+The Individual.csv file should have the following order:
 
-PersonId int            
-FamilyId int         
-FamilyName string   - For when there is no separate family, this will be used as the Family name
+FamilyId int  
+FamilyName string  - For when there is no separate family, this will be used as the Family name
+PersonId int  
 Prefix string  - Punctuation will be ignored: Mr and Mr. will be treated the same.  Rock Defined Type - Title.  
 FirstName string  
 NickName string  
@@ -68,8 +64,8 @@ TODO: remainder columns
 Email string  
 IsEmailActive string (true/false)  
 DateOfBirth string (parses to date - use the following date format: MM/DD/YYYY)      ?? Date format?
-Gender string (m/male f/female) 
- 
+Gender string (m/male f/female)
+
 Prefix string See Note *  
 Suffix string See Note *  
 
@@ -138,7 +134,7 @@ Employer,School,General Note,MedicalNote,Security Note
 
 ?? Some minor changes compared with the following list.  
 ?? Is the order important?  
-?? NOTE: 
+?? NOTE:
 
 
 
