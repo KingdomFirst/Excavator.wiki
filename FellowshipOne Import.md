@@ -8,12 +8,18 @@ This documentation applies to the import of data into Rock using FellowshipOne's
 
 
 ## What's Currently Supported?
-- We currently support the following:
- Individual data
- Custom attributes
- Family relationships
- Visitor relationships
- Household locations
+We currently support the following:
+- Accounts
+- Addresses
+- Batches
+- Communication
+- Companies
+- Contributions
+- Families (excluding visitors)
+- Individuals
+- Pledges
+- Notes
+- Users
 
 ## What's In Development?
 - TODO: document what we plan to support
