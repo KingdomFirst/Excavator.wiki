@@ -1,4 +1,4 @@
-﻿STATUS: Draft  - **checked out to ElimAdmin**
+﻿STATUS: Draft  
 
 ## Intro  
 This documentation applies to the import of data into Rock using CSV (comma separated value) files.  These are text files where columns of data are separated by commas.  These files can be prepared in Excel, and saved in CSV format, or they can be prepared in any text editor.
@@ -16,7 +16,7 @@ This documentation applies to the import of data into Rock using CSV (comma sepa
 - [Sample Family.csv](https://github.com/NewSpring/Excavator/blob/master/Excavator.CSV/Family.csv)
 
 ## <a name="WhatIsSupported"></a>What's Currently Supported?
-- We currently support the following:  
+We currently support the following:  
 - Individual data  
 - Custom attributes for individuals  
 - Family relationships  
