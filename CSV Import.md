@@ -37,7 +37,7 @@ The following general import rules apply:
 * Custom attributes will be added to the appropriate person.  If the person attribute does not exist, it will be created with the header name.
 * FamilyId must be a unique identifier.
 * PersonId must be a unique identifier.
-* Dates must be in this format: MM/DD/YYYY.  The separate must be a "/".
+* Dates can be formatted as MM/DD/YYYY or MM/DD/YY, but we recommend using the standard [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) format: YYYY-MM-DD.
 * The CSV file must use "," as the separator.  If you have fields that contain a ",", then the field content must be enclosed in quotes, e.g. "Flat 1, This Street".
 
 ## <a name="IndividualInformation"></a>Individual Information
