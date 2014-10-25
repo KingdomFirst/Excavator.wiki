@@ -84,7 +84,7 @@ The **Individual.csv** file should have the following columns:
 **IsEmailActive** - string - (Yes, No, blank).  Set's the Email Active flag for Email.   *?? Defaults to Yes if not set.*
 **Allow Bulk Email?** - string - (Yes, No, blank). Set's the Person's Email Preference setting to Email Allowed (Yes), or No Mass Emails (No).  *?? Defaults to Yes if not specified.*  
 **Gender** - string - (m/male f/female)  
-**Age** - int        *?? What happens is no DateOfBirth is specified? *  
+**Age** - int        *?? What happens is no DateOfBirth is specified?*  
 **DateOfBirth** - date  
 **MembershipDate** - string (parses to date)  
 **SalvationDate** - string (parses to date)   
