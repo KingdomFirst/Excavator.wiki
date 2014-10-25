@@ -37,7 +37,7 @@ TODO: document what won't be covered
 ## <a name="GeneralImportRules"></a>General Import Rules
 The following general import rules apply:  
 
-TODO: Review this list of import rules for accuracy and completeness.
+TODO: Review this list of import rules for accuracy and completeness.  
 TODO: Make sure the list of Defined Types is complete throughout.
 
 * Your CSV file must have a column header line.  
