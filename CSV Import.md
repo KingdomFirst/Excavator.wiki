@@ -167,8 +167,8 @@ TODO: Insert pic: ExcavatorCSV-1.jpg
 4. Click **Upload**.  Select your files for import and click Open.  You should get a green message, "Successfully read import file."
 
 5. Click **Connect**.  This will open a dialog box where you specify the connection details for your database.  
-TODO: Insert pic: ExcavatorCSV-SQLConnection.jpg
-
+TODO: Insert pic: ExcavatorCSV-SQLConnection.jpg  
+  
 Enter the address of your database (e.g. rockrms.com, or localhost), the name of your database, and a user name and password to access the database. Click OK.  If a connect can be established you will be given a green message saying 'Successfully connected to the Rock database.'
 
 5. Click Next.
