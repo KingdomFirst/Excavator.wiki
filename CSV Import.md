@@ -1,6 +1,6 @@
 ﻿STATUS: Draft 
 
-**TODO: Insert pic: ExcavatorCSV-Import.jpg  
+**TODO:** Insert pic: ExcavatorCSV-Import.jpg  
 **TODO: Answer questions in *?? italics*.  
 
 ## Intro  
