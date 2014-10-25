@@ -45,9 +45,9 @@ The following general import rules apply:
 
 The INDIVIDUAL.CSV file should have the following columns:
 
-*FamilyId* - string - Must be unique for each family.
-*FamilyName* - string  - For when there is no separate family, this will be used as the Family name.
-*PersonId* - string - Must be unique.
+**FamilyId** - string - Must be unique for each family.  
+**FamilyName** - string  - For when there is no separate family, this will be used as the Family name.  
+**PersonId** - string - Must be unique.  
 Prefix - string  - Rock Defined Type: Title (Mr., Mrs. etc). Punctuation will be ignored: Mr and Mr. are treated the same.  
 FirstName - string  
 NickName - string - The Rock Nickname will default to FirstName if no NickName is given.  
