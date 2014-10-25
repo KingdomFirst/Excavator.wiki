@@ -138,9 +138,10 @@ Note: Both the primary address and the secondary address will be linked to the F
 
 Follow these steps to download and install the Excavator:
 
-1. Download Excavator[Download Excavator](https://github.com/NewSpring/Excavator/blob/master/Excavator.zip).  Right click the 'View the full file' link, and select 'Save link as'.  Specify where, on your PC, you want to save the Excavator.zip file.
+1. Go to the [Download Excavator](https://github.com/NewSpring/Excavator/blob/master/Excavator.zip) page.  Right click the 'View the full file' link, and select 'Save link as'.  Specify where, on your PC, you want to save the Excavator.zip file.
 
 2. Unzip the downloaded Excavator file.  You will have these four files:  
+
 * Excavator.exe  
 * Excavator.CSV.dll  
 * Excavator.F1.dll  
