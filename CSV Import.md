@@ -1,6 +1,6 @@
 ﻿STATUS: Draft 
 
-[Pic: CSVImport.jpg]
+TODO: Insert pic: ExcavatorCSV-Import.jpg
 
 ## Intro  
 This documentation applies to the import of data into Rock using CSV (comma separated value) files.  These are text files where columns of data are separated by commas.  These files can be prepared in Excel, and saved in CSV format, or they can be prepared in any text editor.
@@ -153,16 +153,33 @@ Follow these steps to import your files:
 
 1. Prepare your **Family.csv** and **Individual.csv** files ready for import.
 2. Run **Excavator.exe**.
+
+TODO: Insert pic: ExcavatorCSV-1.jpg
+
 3. Make sure 'CSV' download is selected.
-4. Click **Upload**.  Select your files for import.  
-5. Click **Connect**.  This will open a dialog box where you specify the connection details for your database.  Enter the address of your database (e.g. rockrms.com, or localhost), the name of your database, and a user name and password to access the database. Click OK.  If a connect can be established you will be given a green message saying 'Connection Established.'
+4. Click **Upload**.  Select your files for import and click Open.  You should get a green message, "Successfully read import file."
+5. Click **Connect**.  This will open a dialog box where you specify the connection details for your database.  
+
+TODO: Insert pic: ExcavatorCSV-SQLConnection.jpg
+
+Enter the address of your database (e.g. rockrms.com, or localhost), the name of your database, and a user name and password to access the database. Click OK.  If a connect can be established you will be given a green message saying 'Successfully connected to the Rock database.'
+
 5. Click Next.
 6. You can preview your data if you want to.  Click Next.
+
+TODO: Insert pic: ExcavatorCSV-2.jpg
+
 7. Enter the User who will be running the import - e.g. Admin.
 8. Copy the PasswordKey and PasswordEncryption values from your web.config file in the root of your web site.  Do not include quotes.
+
+TODO: Insert pic: ExcavatorCSV-3.jpg
+
 9. Click Next.  This will start the import.
 10. If something goes wrong, the error message will be copied to the log file in the Log subdirectory where you installed Excavator.exe.  Click the 'OK' at the bottom of the error message to close the error screen.
-11. If all goes well, you will see a screen like this:  *TODO: add completed install screenshot.*
+11. If all goes well, you will see a screen like this:  
+
+TODO: Insert pic: ExcavatorCSV-4.jpg  - a pic of a successful import.
+
 12. Click Close.
 
 ## <a name="Notes"></a>Import Notes & Tips
