@@ -1,7 +1,7 @@
 ﻿STATUS: Draft 
 
-**TODO:** Insert pic: ExcavatorCSV-Import.jpg  
-**TODO: Answer questions in *?? italics*.  
+TODO: Insert pic: ExcavatorCSV-Import.jpg  
+TODO: Answer questions in *?? italics*.  
 
 ## Intro  
 This documentation applies to the import of data into Rock using CSV (comma separated value) files.  These are text files where columns of data are separated by commas.  These files can be prepared in Excel, and saved in CSV format, or they can be prepared in any text editor.
@@ -29,16 +29,16 @@ Excavator CSV currently supports the following:
 - Household locations  
 
 ## <a name="WhatIsInDevelopment"></a>What's In Development?
-**TODO: document what we plan to support
+TODO: document what we plan to support
 
 ## <a name="WhatWontBeCovered"></a>What Won't Be Covered?
-**TODO: document what won't be covered
+TODO: document what won't be covered
 
 ## <a name="GeneralImportRules"></a>General Import Rules
 The following general import rules apply:  
 
-**TODO: Review this list of import rules for accuracy and completeness.
-**TODO: Make sure the list of Defined Types is complete throughout.
+TODO: Review this list of import rules for accuracy and completeness.
+TODO: Make sure the list of Defined Types is complete throughout.
 
 * Your CSV file must have a column header line.  
 * Columns must be in the exact order shown below.  
@@ -142,7 +142,7 @@ Note: Both the primary address and the secondary address will be linked to the F
 
 Follow these steps to download and install the Excavator:
 
-**TODO: Confirm this is the actual way to download Excavator.CSV.
+TODO: Confirm this is the actual way to download Excavator.CSV.
 
 1. Go to the [Download Excavator](https://github.com/NewSpring/Excavator/blob/master/Excavator.zip) page.  Right click the 'View the full file' link, and select 'Save link as'.  Specify where, on your PC, you want to save the Excavator.zip file.
 
@@ -161,7 +161,7 @@ Follow these steps to import your files:
 
 2. Run **Excavator.exe**.
 
-**TODO: Insert pic: ExcavatorCSV-1.jpg
+TODO: Insert pic: ExcavatorCSV-1.jpg
 
 3. Make sure 'CSV' download is selected.
 
@@ -169,7 +169,7 @@ Follow these steps to import your files:
 
 5. Click **Connect**.  This will open a dialog box where you specify the connection details for your database.  
 
-**TODO: Insert pic: ExcavatorCSV-SQLConnection.jpg
+TODO: Insert pic: ExcavatorCSV-SQLConnection.jpg
 
 Enter the address of your database (e.g. rockrms.com, or localhost), the name of your database, and a user name and password to access the database. Click OK.  If a connect can be established you will be given a green message saying 'Successfully connected to the Rock database.'
 
@@ -177,13 +177,13 @@ Enter the address of your database (e.g. rockrms.com, or localhost), the name of
 
 6. You can preview your data if you want to.  Click Next.
 
-**TODO: Insert pic: ExcavatorCSV-2.jpg
+TODO: Insert pic: ExcavatorCSV-2.jpg
 
 7. Enter the User who will be running the import - e.g. Admin.
 
 8. Copy the PasswordKey and PasswordEncryption values from your web.config file in the root of your web site.  Do not include quotes.
 
-**TODO: Insert pic: ExcavatorCSV-3.jpg
+TODO: Insert pic: ExcavatorCSV-3.jpg
 
 9. Click Next.  This will start the import.
 
@@ -191,7 +191,7 @@ Enter the address of your database (e.g. rockrms.com, or localhost), the name of
 
 11. If all goes well, you will see a screen like this:  
 
-**TODO: Insert pic: ExcavatorCSV-4.jpg  - a pic of a successful import.
+TODO: Insert pic: ExcavatorCSV-4.jpg  - a pic of a successful import.
 
 12. Click Close.
 
@@ -199,7 +199,7 @@ Enter the address of your database (e.g. rockrms.com, or localhost), the name of
 
 Follow these steps to check that Rock is loaded with all the defined values you need:  
 
-**TODO: add instructions on extracting values from the db, and how to transfer these to Excel, and/or how to use VLOOKUP to check each column and find any missing values…  
+TODO: add instructions on extracting values from the db, and how to transfer these to Excel, and/or how to use VLOOKUP to check each column and find any missing values…  
 
 *?? You can run more than one import.*   
 *?? You can import only a Family.csv or only a Person.csv file.*  
@@ -208,8 +208,8 @@ Follow these steps to check that Rock is loaded with all the defined values you 
 
 If something goes wrong you can log an issue by following these steps:
 
-**TODO: add instructions.  
+TODO: add instructions.  
 
 If you want to make a suggestion follow these steps:  
 
-**TODO: add instructions.  
+TODO: add instructions.  
