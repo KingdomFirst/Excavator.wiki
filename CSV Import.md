@@ -177,7 +177,9 @@ TODO: add instructions on extracting values from the db, and how to transfer the
 ## <a name="Bugs"></a>How to Report Bugs or Make Enhancement Requests
 
 If something goes wrong you can log an issue by following these steps:
-*TODO: add instructions.
 
-If you want to make a suggestion follow these steps:
-*TODO: add instructions.
+TODO: add instructions.  
+
+If you want to make a suggestion follow these steps:  
+
+TODO: add instructions.  
