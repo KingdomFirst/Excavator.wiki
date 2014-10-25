@@ -10,8 +10,8 @@ This documentation applies to the import of data into Rock using CSV (comma sepa
 [**What's In Development?**](#WhatIsInDevelopment)
 [**What Won't Be Covered?**](#WhatWontBeCovered)  
 [**General Import Rules**](#GeneralImportRules)  
-[**Individual Information**](#IndividualInformation)  
-[**Family Information**](#FamilyInformation)  
+[**How to Prepare Individual Information**](#IndividualInformation)  
+[**How to Prepare Family Information**](#FamilyInformation)  
 [**How To Import Your Files**](#HowTo)  
 [**Import Preparation Notes & Tips**](#Notes)  
 [**How to Report Bugs or Make Enhancement Requests**](#Bugs)
@@ -51,7 +51,7 @@ The following general import rules apply:
 
 *?? If you don't do this, this will happen: ...?*  
 
-## <a name="IndividualInformation"></a>Individual Information
+## <a name="IndividualInformation"></a>How to Prepare Individual Information
 
 - [**Sample Individual.csv**](https://github.com/NewSpring/Excavator/blob/master/Excavator.CSV/Individual.csv)
 
@@ -107,7 +107,7 @@ You may add up another 89 columns of your own Person Attributes after the Twitte
 
 If you would prefer to save the notes fields (GeneralNote, MedicalNote, SecurityNote) as Person Attributes, not as Timeline notes, then use Person Attribute columns with different names.  For example, to add a medical note field that you can view in Extended Attributes and display in the Childhood Information group, than add a column named something different, like 'Note-Medical.'  This will then be saved as a Person Attribute which you can allocate to the Childhood Information group.  
 
-## <a name="FamilyInformation"></a>Family Information
+## <a name="FamilyInformation"></a>How to Prepare Family Information
 
 - [**Sample Family.csv**](https://github.com/NewSpring/Excavator/blob/master/Excavator.CSV/Family.csv)
 
