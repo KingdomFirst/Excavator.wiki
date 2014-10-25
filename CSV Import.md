@@ -161,17 +161,18 @@ Follow these steps to import your files:
 7. Enter the User who will be running the import - e.g. Admin.
 8. Copy the PasswordKey and PasswordEncryption values from your web.config file in the root of your web site.  Do not include quotes.
 9. Click Next.  This will start the import.
-10. If something goes wrong, the error message will be copied to the log file in the Log subdirectory where you installed Excavator.exe.  
-11. If all goes well, you will see a screen like this:  
+10. If something goes wrong, the error message will be copied to the log file in the Log subdirectory where you installed Excavator.exe.  Click the 'OK' at the bottom of the error message to close the error screen.
+11. If all goes well, you will see a screen like this:  *TODO: add completed install screenshot.*
 12. Click Close.
 
 ## <a name="Notes"></a>Import Notes & Tips
 
 Follow these steps to check that Rock is loaded with all the defined values you need:  
-*TODO: add instructions on extracting values from the db, and how to transfer these to Excel, and/or how to use VLOOKUP to check each column and find any missing values…  
 
-*?? You can run more than one import.*
-*?? You can import only a Family.csv or only a Person.csv file.*
+TODO: add instructions on extracting values from the db, and how to transfer these to Excel, and/or how to use VLOOKUP to check each column and find any missing values…  
+
+*?? You can run more than one import.*   
+*?? You can import only a Family.csv or only a Person.csv file.*  
 
 ## <a name="Bugs"></a>How to Report Bugs or Make Enhancement Requests
 
