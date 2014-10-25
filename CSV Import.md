@@ -43,30 +43,37 @@ The following general import rules apply:
 ## <a name="IndividualInformation"></a>Individual Information
 - TODO: document all fields from Individual.csv, including possible values
 
-The Individual.csv file should have the following order:
+The INDIVIDUAL.CSV file should have the following columns:
 
-FamilyId int  
-FamilyName string  - For when there is no separate family, this will be used as the Family name
-PersonId int  
-Prefix string  - Punctuation will be ignored: Mr and Mr. will be treated the same.  Rock Defined Type - Title.  
-FirstName string  
-NickName string  
-MiddleName string  
-LastName string  
-Suffix string  See Note *  Rock Defined Type - Suffix.
-FormerName string    -  ?? Where does this get saved to ?
-FamilyRole string     - See Note *.  Either Adult or Child.     ?? Visitor?
-MaritalStatus string See Note *    Rock Defined Type - Marital Status
-ConnectionStatus string   - See Note *.  Rock Defined Type - Connection Status
-RecordStatus string   - See Note *.  Rock Defined Type - Record Status
+*FamilyId* - string - Must be unique for each family.
+*FamilyName* - string  - For when there is no separate family, this will be used as the Family name.
+*PersonId* - string - Must be unique.
+Prefix - string  - Rock Defined Type: Title (Mr., Mrs. etc). Punctuation will be ignored: Mr and Mr. are treated the same.  
+FirstName - string  
+NickName - string - The Rock Nickname will default to FirstName if no NickName is given.  
+MiddleName - string  
+LastName - string  
+Suffix - string - Rock Defined Type: Suffix (Sr., Jr., etc.) 
+FormerName - string - Person Attribute: FormerName. 
+FamilyRole - string - Either 'Adult' or 'Child'.     ?? Visitor?
+MaritalStatus - string - Rock Defined Type: Marital Status (Married, Single, etc.)
+ConnectionStatus - string - Rock Defined Type - Connection Status. (Visitor, Member, Attendee, etc.)
+RecordStatus - string - Rock Defined Type: Record Status (Active, Inactive).
+IsDeceased - string - Yes/No/blank.  If Yes then RecordStatus will be set to Inactive.
+CreatedDate - date - Rock Person core attribute.
+HomePhone - string
+MobilePhone - string
+WorkPhone - string
+SMS Allowed? - string - (Yes, No, blank).  Set's the SMS Allowed flag for the MobilePhone number only.
+Email - string
+SecondaryEmail - string - Person Attribute.
+IsEmailActive - string - (Yes, No, blank).  Set's the Email Active flag for Email.
+Allow Bulk Email? - string - (Yes, No, blank). Set's the 
 
-TODO: remainder columns
+TODO: continue from here.
 
-Email string  
-IsEmailActive string (true/false)  
-DateOfBirth string (parses to date - use the following date format: MM/DD/YYYY)      ?? Date format?
-Gender string (m/male f/female)
-
+DateOfBirth - date 
+Gender - string - (m/male f/female)
 Prefix string See Note *  
 Suffix string See Note *  
 
