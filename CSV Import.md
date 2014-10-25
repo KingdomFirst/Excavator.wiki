@@ -36,6 +36,8 @@ Excavator CSV currently supports the following:
 ## <a name="GeneralImportRules"></a>General Import Rules
 The following general import rules apply:  
 
+TODO: Review this list of import rules for accuracy and completeness.
+
 * Your CSV file must have a column header line.  
 * Columns must be in the exact order shown below.  
 * Pre-defined attributes have a set of values in Rock; for example, Prefix, Marital Status, State, Country.  If you have additional values in your data, you should add them to the default list before starting the import.  
