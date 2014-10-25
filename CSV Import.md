@@ -1,4 +1,4 @@
-﻿STATUS: Draft -     **Signed out to ElimAdmin**
+﻿STATUS: Draft 
 
 [Pic: CSVImport.jpg]
 
