@@ -55,7 +55,7 @@ The following general import rules apply:
 
 - [**Sample Individual.csv**](https://github.com/NewSpring/Excavator/blob/master/Excavator.CSV/Individual.csv)
 
-Each person listed on a separate row in the **Individual.csv** file will be added to the Person table in the Rock database as individuals.  They will be linked to the corresponding Family based on the FamilyId that you specify. 
+Each person listed on a separate row in the **Individual.csv** file will be added to the Person table in the Rock database as individuals.  They will be linked to their corresponding Family based on the FamilyId that you specify. 
 
 The **Individual.csv** file should have the following columns:  
 
@@ -74,14 +74,14 @@ The **Individual.csv** file should have the following columns:
 **ConnectionStatus** - string - Rock Defined Type - Connection Status. (Visitor, Member, Attendee, etc.)  *?? Defaults to Visitor.*  
 **RecordStatus** - string - Rock Defined Type: Record Status (Active, Inactive).  *?? Defaults to Inactive.*  
 **IsDeceased** - string - (Yes/No/blank).  If Yes then RecordStatus will be set to Inactive.  
-**CreatedDate** - string (parses to date). If not set then the date of import will be used.  *?? This will impact Rock's Length of Attendance badge values (how long someone has been at your church. *    
+**CreatedDate** - string (parses to date). If not set then the date of import will be used.  *?? This will impact Rock's Length of Attendance badge values (how long someone has been at your church.*    
 **HomePhone** - string      *?? Formatting examples?*
 **MobilePhone** - string  
 **WorkPhone** - string  
 **SMS Allowed?** - string - (Yes, No, blank).  Set's the SMS Allowed flag for the MobilePhone number only.   *?? What does blank equate to? Yes or No?  Defaults to Yes if not specified.*  
 **Email** - string  
 **SecondaryEmail** - string - Person Attribute.  
-**IsEmailActive** - string - (Yes, No, blank).  Set's the Email Active flag for Email.   *?? Defaults to Yes if not set.*
+**IsEmailActive** - string - (Yes, No, blank).  Set's the Email Active flag for Email.   *?? Defaults to Yes if not set.*  
 **Allow Bulk Email?** - string - (Yes, No, blank). Set's the Person's Email Preference setting to Email Allowed (Yes), or No Mass Emails (No).  *?? Defaults to Yes if not specified.*  
 **Gender** - string - (m/male f/female)  
 **Age** - int        *?? What happens is no DateOfBirth is specified?*  
@@ -101,9 +101,10 @@ The **Individual.csv** file should have the following columns:
 **Facebook** - string - Person Attribute.  
 **Instagram** - string - Person Attribute.  
 **Twitter** - string - Person Attribute.  
-The maximum number of columns in the Individual.csv file is 131.
 
-You may add up another 89 columns of your own Person Attributes after the Twitter column.  These attributes will be added if they are not already set up.
+You may add up another 89 columns of your own Person Attributes after the Twitter column.  These attributes will be added if they are not already set up.  
+
+The maximum number of columns in the Individual.csv file is 131.  
 
 If you would prefer to save the notes fields (GeneralNote, MedicalNote, SecurityNote) as Person Attributes, not as Timeline notes, then use Person Attribute columns with different names.  For example, to add a medical note field that you can view in Extended Attributes and display in the Childhood Information group, than add a column named something different, like 'Note-Medical.'  This will then be saved as a Person Attribute which you can allocate to the Childhood Information group.  
 
@@ -116,20 +117,20 @@ Each family listed in the **Family.csv** file will be added to the Group table i
 The **Family.csv** file should have these columns:   
 
 **FamilyId** - string - Mandatory.  Must be unique.   
-**FamilyName** - string  - Mandatory. 
+**FamilyName** - string  - Mandatory.  
 **Campus** - string - Must be a valid Rock Campus, e.g. Main Campus. You can use the Campus name (Main Campus) or the Campus code (MAIN).  
 **Address** - string  
 **Address2** - string  
 **City** - string  
 **State** - string - Rock Defined Type: Address State.  Must be a valid state for the country.  
 **ZipCode** - string  
-**Country** - string - Rock Defined Type: Countries.   Use the country code not the country name, e.g. US not United States.
+**Country** - string - Rock Defined Type: Countries.   Use the country code not the country name, e.g. US not United States.  
 **SecondaryAddress** - string  
 **SecondaryAddress2** - string  
 **SecondaryCity** - string  
 **SecondaryState** - string - Rock Defined Type: Address State.  Must be a valid state for the Secondary Country.  
 **SecondaryZipCode** - string  
-**SecondaryCountry** - string - Rock Define Type: Countries.   Use the country code not the country name, e.g. US not United States.
+**SecondaryCountry** - string - Rock Define Type: Countries.   Use the country code not the country name, e.g. US not United States.  
 
 Note: Both the primary address and the secondary address will be linked to the Family as 'Home' address types.
 
@@ -137,13 +138,13 @@ Note: Both the primary address and the secondary address will be linked to the F
 
 Follow these steps to download and install the Excavator:
 
-1. Download Excavator.  Right click the 'View file' link, and select 'Save link as'.  Specify where, on your PC, you want to save the file.
+1. Download Excavator[Download Excavator](https://github.com/NewSpring/Excavator/blob/master/Excavator.zip).  Right click the 'View the full file' link, and select 'Save link as'.  Specify where, on your PC, you want to save the Excavator.zip file.
 
 2. Unzip the downloaded Excavator file.  You will have these four files:  
-- Excavator.exe  
-- Excavator.CSV.dll  
-- Excavator.F1.dll  
-- Excavator.config  
+* Excavator.exe  
+* Excavator.CSV.dll  
+* Excavator.F1.dll  
+* Excavator.exe.config  
 
 You are now ready to Excavate!
 
