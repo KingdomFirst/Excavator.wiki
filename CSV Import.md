@@ -1,4 +1,6 @@
-﻿STATUS: Draft 
+EXCAVATOR.CSV STATUS: Beta. Minor issues to be resolved prior to release.
+
+DOC ﻿STATUS: Draft 
 
 TODO: Insert pic: ExcavatorCSV-Import.jpg  
 TODO: Answer questions in *?? italics*.  
