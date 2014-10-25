@@ -7,19 +7,20 @@ This documentation applies to the import of data into Rock using CSV (comma sepa
 
 ## Links
 [**What's Currently Supported?**](#WhatIsSupported)  
-[What's In Development?](#WhatIsInDevelopment)
-[What Won't Be Covered?](#WhatWontBeCovered)  
-[General Import Rules](#GeneralImportRules)  
-[Individual Information](#IndividualInformation)  
-[Family Information](#FamilyInformation)  
-[How To Import Your Files](#HowTo)  
-[Import Notes & Tips](#Notes)  
+[**What's In Development?**](#WhatIsInDevelopment)
+[**What Won't Be Covered?**](#WhatWontBeCovered)  
+[**General Import Rules**](#GeneralImportRules)  
+[**Individual Information**](#IndividualInformation)  
+[**Family Information**](#FamilyInformation)  
+[**How To Import Your Files**](#HowTo)  
+[**Import Preparation Notes & Tips**](#Notes)  
+[**How to Report Bugs or Make Enhancement Requests**](#Bugs)
 
 - [Sample Individual.csv](https://github.com/NewSpring/Excavator/blob/master/Excavator.CSV/Individual.csv)
 - [Sample Family.csv](https://github.com/NewSpring/Excavator/blob/master/Excavator.CSV/Family.csv)
 
 ## <a name="WhatIsSupported"></a>What's Currently Supported?
-We currently support the following:  
+Excavator CSV currently supports the following:  
 - Individual data  
 - Custom attributes for individuals  
 - Family relationships  
@@ -43,43 +44,47 @@ The following general import rules apply:
 * PersonId must be a unique identifier.  
 * Dates can be formatted as MM/DD/YYYY or MM/DD/YY, but we recommend using the standard [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) format: YYYY-MM-DD.  
 * The CSV file must use "," as the separator.  If you have fields that contain a ",", then the field content must be enclosed in quotes, e.g. "Flat 1, This Street".  
+* Excavator does not do any duplicate checking.  It is up to you to ensure that each Family and Individual in your files is unique.
+* Excavator does, however, check that the FamilyId and the PersonId are unique.  *?? What does it do if it finds a duplicate or a record already existing in the db with one of these values?*
 
-* **Reminder**:* before you import your files make sure you have entered corresponding values in the Rock Defined Type lists for all your matching values.  This includes Title, Suffix, MaritalStatus, FamilyRole, ConnectionStatus.   
+***Reminder:*** before you import your files make sure you have entered corresponding values in the Rock Defined Type lists for all your matching values.  This includes Title, Suffix, MaritalStatus, FamilyRole, ConnectionStatus.   
 
 *?? If you don't do this, this will happen: ...?*  
 
 ## <a name="IndividualInformation"></a>Individual Information
 
-Individuals listed in the individual.csv file will be added to the Person table in the Rock database as individuals.  They will be linked to the corresponding Family based on the FamilyId specified.
+- [**Sample Individual.csv**](https://github.com/NewSpring/Excavator/blob/master/Excavator.CSV/Individual.csv)
 
-The INDIVIDUAL.CSV file should have the following columns:  
+Each person listed on a separate row in the **Individual.csv** file will be added to the Person table in the Rock database as individuals.  They will be linked to the corresponding Family based on the FamilyId that you specify. 
 
-**FamilyId** - string - Must be unique for each family.  
+The **Individual.csv** file should have the following columns:  
+
+**FamilyId** - string - Mandatory.  Must be unique for each family.  
 **FamilyName** - string  - For when there is no separate family, this will be used as the Family name.  
-**PersonId** - string - Must be unique.  
-Prefix - string  - Rock Defined Type: Title (Mr., Mrs. etc). Punctuation will be ignored: Mr and Mr. are treated the same.  
-**FirstName** - string  
-**NickName** - string - The Rock Nickname will default to FirstName if no **NickName** is given.  
+**PersonId** - string - Mandatory.  Must be unique.  
+**Prefix** - string  - Rock Defined Type: Title (Mr., Mrs. etc). Punctuation will be ignored: Mr and Mr. are treated the same.  
+**FirstName** - string - Mandatory.  
+**NickName** - string - The Rock Nickname will default to FirstName if no NickName is given.  
 **MiddleName** - string  
-**LastName** - string  
-**Suffix** - string - Rock Defined Type: Suffix (Sr., Jr., etc.) 
+**LastName** - string - Mandatory.  
+**Suffix** - string - Rock Defined Type: Suffix (Sr., Jr., etc.).  
 **FormerName** - string - Person Attribute: FormerName.  
-**FamilyRole** - string - Either 'Adult' or 'Child'.     ?? Visitor?  
-**MaritalStatus** - string - Rock Defined Type: Marital Status (Married, Single, etc.)  
-**ConnectionStatus** - string - Rock Defined Type - Connection Status. (Visitor, Member, Attendee, etc.)  
-**RecordStatus** - string - Rock Defined Type: Record Status (Active, Inactive).  
+**FamilyRole** - string - Either 'Adult' or 'Child'.     *?? Visitor?  Defaults to what if not set?* 
+**MaritalStatus** - string - Rock Defined Type: Marital Status (Married, Single, etc.)  *?? Defaults to Single?*  
+**ConnectionStatus** - string - Rock Defined Type - Connection Status. (Visitor, Member, Attendee, etc.)  *?? Defaults to Visitor.*  
+**RecordStatus** - string - Rock Defined Type: Record Status (Active, Inactive).  *?? Defaults to Inactive.*  
 **IsDeceased** - string - (Yes/No/blank).  If Yes then RecordStatus will be set to Inactive.  
-**CreatedDate** - date - Rock Person core attribute.  
-**HomePhone** - string  
-**MobilePhone - string  
-**WorkPhone*** - string  
-**SMS Allowed?** - string - (Yes, No, blank).  Set's the SMS Allowed flag for the MobilePhone number only.   *?? What does blank equate to? Yes or No?*  
+**CreatedDate** - string (parses to date). If not set then the date of import will be used.  *?? This will impact Rock's Length of Attendance badge values (how long someone has been at your church. *    
+**HomePhone** - string      *?? Formatting examples?*
+**MobilePhone** - string  
+**WorkPhone** - string  
+**SMS Allowed?** - string - (Yes, No, blank).  Set's the SMS Allowed flag for the MobilePhone number only.   *?? What does blank equate to? Yes or No?  Defaults to Yes if not specified.*  
 **Email** - string  
 **SecondaryEmail** - string - Person Attribute.  
-**IsEmailActive** - string - (Yes, No, blank).  Set's the Email Active flag for Email.  
-**Allow Bulk Email?** - string - (Yes, No, blank). Set's the Person's Email Preference setting to Yes-Email Allowed, No-No Mass Emails.  
+**IsEmailActive** - string - (Yes, No, blank).  Set's the Email Active flag for Email.   *?? Defaults to Yes if not set.*
+**Allow Bulk Email?** - string - (Yes, No, blank). Set's the Person's Email Preference setting to Email Allowed (Yes), or No Mass Emails (No).  *?? Defaults to Yes if not specified.*  
 **Gender** - string - (m/male f/female)  
-**Age** - int     ***?? What happens is no DateOfBirth is specified? ***  
+**Age** - int        *?? What happens is no DateOfBirth is specified? *  
 **DateOfBirth** - date  
 **MembershipDate** - string (parses to date)  
 **SalvationDate** - string (parses to date)   
@@ -90,48 +95,86 @@ Prefix - string  - Rock Defined Type: Title (Mr., Mrs. etc). Punctuation will be
 **Occupation** - string - Person Attribute: Position.  
 **Employer** - string - Person Attribute.  
 **School** - string - Rock Defined Type: School (Sr., Jr., etc.)   
-**GeneralNote** - string - Rock Timeline note.  
-**MedicalNote** - string - Rock Timeline note.  
-**SecurityNote** - string - Rock Timeline note.  
+**GeneralNote** - string - Rock Timeline general note.  
+**MedicalNote** - string - Rock Timeline private note.  
+**SecurityNote** - string - Rock Timeline private note.  
 **Facebook** - string - Person Attribute.  
 **Instagram** - string - Person Attribute.  
 **Twitter** - string - Person Attribute.  
+The maximum number of columns in the Individual.csv file is 131.
 
-You may add up to 131 columns of your own Person Attributes after the Twitter column.  These attributes will be added if they are not already set up.
+You may add up another 89 columns of your own Person Attributes after the Twitter column.  These attributes will be added if they are not already set up.
+
+If you would prefer to save the notes fields (GeneralNote, MedicalNote, SecurityNote) as Person Attributes, not as Timeline notes, then use Person Attribute columns with different names.  For example, to add a medical note field that you can view in Extended Attributes and display in the Childhood Information group, than add a column named something different, like 'Note-Medical.'  This will then be saved as a Person Attribute which you can allocate to the Childhood Information group.  
 
 ## <a name="FamilyInformation"></a>Family Information
 
-Families listed in the family.csv file will be added to the Group table in the Rock database as family groups.  
+- [**Sample Family.csv**](https://github.com/NewSpring/Excavator/blob/master/Excavator.CSV/Family.csv)
 
-The FAMILY.CSV file should have these columns:   
+Each family listed in the **Family.csv** file will be added to the Group table in the Rock database as family groups.  
 
-**FamilyId** - string - Must be unique.   
-**FamilyName** - string  
+The **Family.csv** file should have these columns:   
+
+**FamilyId** - string - Mandatory.  Must be unique.   
+**FamilyName** - string  - Mandatory. 
 **Campus** - string - Must be a valid Rock Campus, e.g. Main Campus. You can use the Campus name (Main Campus) or the Campus code (MAIN).  
 **Address** - string  
 **Address2** - string  
 **City** - string  
 **State** - string - Rock Defined Type: Address State.  Must be a valid state for the country.  
 **ZipCode** - string  
-**Country** - string - Rock Defined Type: Countries.   
+**Country** - string - Rock Defined Type: Countries.   Use the country code not the country name, e.g. US not United States.
 **SecondaryAddress** - string  
 **SecondaryAddress2** - string  
 **SecondaryCity** - string  
 **SecondaryState** - string - Rock Defined Type: Address State.  Must be a valid state for the Secondary Country.  
 **SecondaryZipCode** - string  
-**SecondaryCountry** - string - Rock Define Type: Countries.  
+**SecondaryCountry** - string - Rock Define Type: Countries.   Use the country code not the country name, e.g. US not United States.
 
 Note: Both the primary address and the secondary address will be linked to the Family as 'Home' address types.
 
 ## <a name="HowTo"></a>How To Import Your Files
 
-Follow these steps to download the Excavator and import your files:
+Follow these steps to download and install the Excavator:
 
-1. Download  
-2. Unzip  
-3. Run  
+1. Download Excavator.  Right click the 'View file' link, and select 'Save link as'.  Specify where, on your PC, you want to save the file.
+
+2. Unzip the downloaded Excavator file.  You will have these four files:  
+- Excavator.exe  
+- Excavator.CSV.dll  
+- Excavator.F1.dll  
+- Excavator.config  
+
+You are now ready to Excavate!
+
+Follow these steps to import your files:
+
+1. Prepare your **Family.csv** and **Individual.csv** files ready for import.
+2. Run **Excavator.exe**.
+3. Make sure 'CSV' download is selected.
+4. Click **Upload**.  Select your files for import.  
+5. Click **Connect**.  This will open a dialog box where you specify the connection details for your database.  Enter the address of your database (e.g. rockrms.com, or localhost), the name of your database, and a user name and password to access the database. Click OK.  If a connect can be established you will be given a green message saying 'Connection Established.'
+5. Click Next.
+6. You can preview your data if you want to.  Click Next.
+7. Enter the User who will be running the import - e.g. Admin.
+8. Copy the PasswordKey and PasswordEncryption values from your web.config file in the root of your web site.  Do not include quotes.
+9. Click Next.  This will start the import.
+10. If something goes wrong, the error message will be copied to the log file in the Log subdirectory where you installed Excavator.exe.  
+11. If all goes well, you will see a screen like this:  
+12. Click Close.
 
 ## <a name="Notes"></a>Import Notes & Tips
 
-Follow these steps to check that Rock is loaded with all the values you need:  
-?? -	Instructions on extracting values from the db, and how to transfer these to Excel, and how to use VLOOKUP to check each column and find any missing values…  
+Follow these steps to check that Rock is loaded with all the defined values you need:  
+*TODO: add instructions on extracting values from the db, and how to transfer these to Excel, and/or how to use VLOOKUP to check each column and find any missing values…  
+
+*?? You can run more than one import.*
+*?? You can import only a Family.csv or only a Person.csv file.*
+
+## <a name="Bugs"></a>How to Report Bugs or Make Enhancement Requests
+
+If something goes wrong you can log an issue by following these steps:
+*TODO: add instructions.
+
+If you want to make a suggestion follow these steps:
+*TODO: add instructions.
