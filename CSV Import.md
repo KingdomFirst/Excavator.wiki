@@ -75,7 +75,7 @@ The **Individual.csv** file should have the following columns:
 **RecordStatus** - string - Rock Defined Type: Record Status (Active, Inactive).  *?? Defaults to Inactive.*  
 **IsDeceased** - string - (Yes/No/blank).  If Yes then RecordStatus will be set to Inactive.  
 **CreatedDate** - string (parses to date). If not set then the date of import will be used.  *?? This will impact Rock's Length of Attendance badge values (how long someone has been at your church.*    
-**HomePhone** - string      *?? Formatting examples?*
+**HomePhone** - string      *?? Formatting examples?*  
 **MobilePhone** - string  
 **WorkPhone** - string  
 **SMS Allowed?** - string - (Yes, No, blank).  Set's the SMS Allowed flag for the MobilePhone number only.   *?? What does blank equate to? Yes or No?  Defaults to Yes if not specified.*  
