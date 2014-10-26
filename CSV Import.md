@@ -1,3 +1,5 @@
+**Check out to ElimAdmin**
+
 EXCAVATOR.CSV STATUS: Beta. Minor issues to be resolved prior to release.
 
 DOC ﻿STATUS: Draft 
