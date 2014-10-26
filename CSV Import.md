@@ -201,22 +201,22 @@ TODO: Insert pic: ExcavatorCSV-4.jpg  - a pic of a successful import.
 
 After Import you will need to allocate added Person Attributes to Attribute Categories in order to display them.  All new Person Attributes are imported with no allocated Attribute Category.
 
-***
+**
 Hint: 
-Follow these steps to set up Rock to show Extended Attributes at the bottom of the Person Edit Page (Edit Individual):
-1. Open an Edit Person page.
-* Open Page Zones.
-* Expand the Page Blocks for the Main page zone.
-* Add a Page Zone.  Give it the name of your Attribute Category, and select 'Attribute Values' (from under CRM > Person Details group.)
-* Click Save and Done.
-* Refresh the screen.
-* Open the page's Block Configuration.
-* Open the Block Properties for the newly added block.
-* Select the Category of attribute values you want to display.
-* Click Save and refresh the page.
-* Repeat this process for as many of the Attribute Categories you want to display on the Edit Person page.
+Follow these steps to set up Rock to show Extended Attributes at the bottom of the Person Edit Page (Edit Individual):  
+1. Open an Edit Person page.  
+* Open Page Zones.  
+* Expand the Page Blocks for the Main page zone.  
+* Add a Page Zone.  Give it the name of your Attribute Category, and select 'Attribute Values' (from under CRM > Person Details group.)  
+* Click Save and Done.  
+* Refresh the screen.  
+* Open the page's Block Configuration.  
+* Open the Block Properties for the newly added block.  
+* Select the Category of attribute values you want to display.  
+* Click Save and refresh the page.  
+* Repeat this process for as many of the Attribute Categories you want to display on the Edit Person page.  
 
-***
+**
 
 Follow these steps to check that Rock is loaded with all the defined values you need:  
 
