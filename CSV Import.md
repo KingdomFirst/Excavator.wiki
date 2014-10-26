@@ -141,7 +141,7 @@ The **Family.csv** file should have these columns:
 **SecondaryZipCode** - string  
 **SecondaryCountry** - string - Rock Define Type: Countries.   Use the country code not the country name, e.g. US not United States.  
 
-Note: Both the primary address and the secondary address will be linked to the Family as 'Home' address types.
+**Note:** The primary address will be loaded with an address type of 'Home.'  The secondary address will be loaded with an address type of 'Work.' 
 
 ## <a name="HowTo"></a>How To Import Your Files
 
