@@ -1,5 +1,6 @@
-EXCAVATOR.CSV STATUS: Beta. 
+**Checked out to ElimAdmin**
 
+EXCAVATOR.CSV STATUS: Beta. 
 DOC ﻿STATUS: Draft 
 
 TODO: Insert pic: ExcavatorCSV-Import.jpg  
@@ -51,8 +52,10 @@ TODO: Make sure the list of Defined Types is complete throughout.
 * PersonId must be a unique identifier.  
 * Dates can be formatted as MM/DD/YYYY or MM/DD/YY, but we recommend using the standard [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) format: YYYY-MM-DD.  
 * The CSV file must use "," as the separator.  If you have fields that contain a ",", then the field content must be enclosed in quotes, e.g. "Flat 1, This Street".  
-* Excavator does not do any duplicate checking.  It is up to you to ensure that each Family and Individual in your files is unique.
+* Excavator does not do any duplicate checking for individuals.  It is up to you to ensure that each Family and Individual in your files is unique.
+* Excavator ignores any family groups (both the Family.csv line and any individuals in Individuals.csv that have that FamilyId) if the FamilyID is already found in the database.
 * Excavator does, however, check that the FamilyId and the PersonId are unique.  *?? What does it do if it finds a duplicate or a record already existing in the db with one of these values?*
+* Make sure you don't have the import files open when you try to run Excavator - Excavator wont run if you do.
 
 ***Reminder:*** before you import your files make sure you have entered corresponding values in the Rock Defined Type lists for all your matching values.  This includes Title, Suffix, MaritalStatus, FamilyRole, ConnectionStatus.   
 
@@ -192,7 +195,7 @@ TODO: Insert pic: ExcavatorCSV-3.jpg
 
 9. Click Next.  This will start the import.
 
-10. If something goes wrong, the error message will be copied to the log file in the Log subdirectory where you installed Excavator.exe.  Click the 'OK' at the bottom of the error message to close the error screen.
+10. If something goes wrong an error message will be displayed.  The error message will be copied to a log file in the Log subdirectory where you installed Excavator.exe.  Click the 'OK' at the bottom of the error message to close the error screen.  If an error occurs like this then NO changes will be made to your database: the source or the cause of the error will need to be fixed in order to proceed.  
 
 11. If all goes well, you will see a screen like this:  
 TODO: Insert pic: ExcavatorCSV-4.jpg  - a pic of a successful import.
