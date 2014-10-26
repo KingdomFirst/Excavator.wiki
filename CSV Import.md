@@ -117,6 +117,10 @@ The maximum number of columns in the Individual.csv file is 131.
 
 If you would prefer to save the notes fields (GeneralNote, MedicalNote, SecurityNote) as Person Attributes, not as Timeline notes, then use Person Attribute columns with different names.  For example, to add a medical note field that you can view in Extended Attributes and display in the Childhood Information group, than add a column named something different, like 'Note-Medical.'  This will then be saved as a Person Attribute which you can allocate to the Childhood Information group.  
 
+But what if you don't use one of the Person Attributes that are included in the Individual.csv file, like 'FormerName' or 'SalvationDate'?  That's fine: just leave that column empty and the attribute will not be created.
+
+*?? Confirm that Excavator will not set up any Person Attributes if there are no values in any of the rows for that column.*
+
 ## <a name="FamilyInformation"></a>How to Prepare Family Information
 
 - [**Sample Family.csv**](https://github.com/NewSpring/Excavator/blob/master/Excavator.CSV/Family.csv)
@@ -141,7 +145,7 @@ The **Family.csv** file should have these columns:
 **SecondaryZipCode** - string  
 **SecondaryCountry** - string - Rock Define Type: Countries.   Use the country code not the country name, e.g. US not United States.  
 
-**Note:** The primary address will be loaded with an address type of 'Home.'  The secondary address will be loaded with an address type of 'Work.' 
+**Note:** The primary address will be loaded with an address type of 'Home.'  The secondary address will be loaded with an address type of 'Work.'  The 'Mailing' and 'Location' flags will be turned on for both addresses.  
 
 ## <a name="HowTo"></a>How To Import Your Files
 
@@ -195,7 +199,28 @@ TODO: Insert pic: ExcavatorCSV-4.jpg  - a pic of a successful import.
 
 ## <a name="Notes"></a>Import Notes & Tips
 
+After Import you will need to allocate added Person Attributes to Attribute Categories in order to display them.  All new Person Attributes are imported with no allocated Attribute Category.
+
+***
+Hint: 
+Follow these steps to set up Rock to show Extended Attributes at the bottom of the Person Edit Page (Edit Individual):
+1. Open an Edit Person page.
+* Open Page Zones.
+* Expand the Page Blocks for the Main page zone.
+* Add a Page Zone.  Give it the name of your Attribute Category, and select 'Attribute Values' (from under CRM > Person Details group.)
+* Click Save and Done.
+* Refresh the screen.
+* Open the page's Block Configuration.
+* Open the Block Properties for the newly added block.
+* Select the Category of attribute values you want to display.
+* Click Save and refresh the page.
+* Repeat this process for as many of the Attribute Categories you want to display on the Edit Person page.
+
+***
+
 Follow these steps to check that Rock is loaded with all the defined values you need:  
+
+
 
 TODO: add instructions on extracting values from the db, and how to transfer these to Excel, and/or how to use VLOOKUP to check each column and find any missing values…  
 
