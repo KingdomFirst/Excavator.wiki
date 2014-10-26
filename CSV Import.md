@@ -72,46 +72,46 @@ The **Individual.csv** file should have the following columns:
 |---------------|--------|-----------------------------------------------------------------------------|
 |**FamilyId** | string | Mandatory.  Must be unique for each family.  |
 |**FamilyName** | string |For when there is no separate family, this will be used as the Family name.  |
-**PersonId** - string - Mandatory.  Must be unique.  
-**Prefix** - string  - Rock Defined Type: Title (Mr., Mrs. etc). Punctuation will be ignored: Mr and Mr. are treated the same.  
-**FirstName** - string - Mandatory.  
-**NickName** - string - The Rock Nickname will default to FirstName if no NickName is given.  
-**MiddleName** - string  
-**LastName** - string - Mandatory.  
-**Suffix** - string - Rock Defined Type: Suffix (Sr., Jr., etc.).  
-**FormerName** - string - Person Attribute: FormerName.  
-**FamilyRole** - string - Either 'Adult' or 'Child'.     *?? Visitor?  Defaults to what if not set?* 
-**MaritalStatus** - string - Rock Defined Type: Marital Status (Married, Single, etc.)  *?? Defaults to Single?*  
-**ConnectionStatus** - string - Rock Defined Type - Connection Status. (Visitor, Member, Attendee, etc.)  *?? Defaults to Visitor.*  
-**RecordStatus** - string - Rock Defined Type: Record Status (Active, Inactive).  *?? Defaults to Inactive.*  
-**IsDeceased** - string - (Yes/No/blank).  If Yes then RecordStatus will be set to Inactive.  
-**CreatedDate** - string (parses to date). If not set then the date of import will be used.  *?? This will impact Rock's Length of Attendance badge values (how long someone has been at your church.*    
-**HomePhone** - string      *?? Formatting examples?*  
-**MobilePhone** - string  
-**WorkPhone** - string  
-**SMS Allowed?** - string - (Yes, No, blank).  Set's the SMS Allowed flag for the MobilePhone number only.   *?? What does blank equate to? Yes or No?  Defaults to Yes if not specified.*  
-**Email** - string  
-**SecondaryEmail** - string - Person Attribute.  
-**IsEmailActive** - string - (Yes, No, blank).  Set's the Email Active flag for Email.   *?? Defaults to Yes if not set.*  
-**Allow Bulk Email?** - string - (Yes, No, blank). Set's the Person's Email Preference setting to Email Allowed (Yes), or No Mass Emails (No).  *?? Defaults to Yes if not specified.*  
-**Gender** - string - (m/male f/female)  
-**Age** - int        *?? What happens is no DateOfBirth is specified?*  
-**DateOfBirth** - date  
-**MembershipDate** - string (parses to date)  
-**SalvationDate** - string (parses to date)   
-**BaptismDate** - string (parses to date)  
-**AnniversaryDate** - string (parses to date)  
-**FirstVisit** - string (parses to date)  
-**PreviousChurch** - string - Person Attribute.  
-**Occupation** - string - Person Attribute: Position.  
-**Employer** - string - Person Attribute.  
-**School** - string - Rock Defined Type: School (Sr., Jr., etc.)   
-**GeneralNote** - string - Rock Timeline general note.  
-**MedicalNote** - string - Rock Timeline private note.  
-**SecurityNote** - string - Rock Timeline private note.  
-**Facebook** - string - Person Attribute.  
-**Instagram** - string - Person Attribute.  
-**Twitter** - string - Person Attribute.  
+|**PersonId** | string |Mandatory.  Must be unique.  |
+|**Prefix** | string  |Rock Defined Type: Title (Mr., Mrs. etc). Punctuation will be ignored: Mr and Mr. are treated the same.  |
+|**FirstName** | string |Mandatory.  |
+|**NickName** | string |The Rock Nickname will default to FirstName if no NickName is given.  |
+|**MiddleName** | string |
+|**LastName** | string |Mandatory.  |
+|**Suffix** | string |Rock Defined Type: Suffix (Sr., Jr., etc.).  |
+|**FormerName** | string |Person Attribute: FormerName.  |
+|**FamilyRole** | string |Either 'Adult' or 'Child'.     *?? Visitor?  Defaults to what if not set?* |
+|**MaritalStatus** | string |Rock Defined Type: Marital Status (Married, Single, etc.)  *?? Defaults to Single?*  |
+|**ConnectionStatus** | string |Rock Defined Type - Connection Status. (Visitor, Member, Attendee, etc.)  *?? Defaults to Visitor.*  |
+|**RecordStatus** | string |Rock Defined Type: Record Status (Active, Inactive).  *?? Defaults to Inactive.*  |
+|**IsDeceased** | string |(Yes/No/blank).  If Yes then RecordStatus will be set to Inactive.  |
+|**CreatedDate** | string |(parses to date). If not set then the date of import will be used.  *?? This will impact Rock's Length of Attendance badge values (how long someone has been at your church.*  |
+|**HomePhone** | string |*?? Formatting examples?*  |
+|**MobilePhone** | string ||  
+|**WorkPhone** | string || 
+|**SMS Allowed?** | string |(Yes, No, blank).  Set's the SMS Allowed flag for the MobilePhone number only.   *?? What does blank equate to? Yes or No?  Defaults to Yes if not specified.*  |
+|**Email** |string || 
+|**SecondaryEmail** | string |Person Attribute.  |
+|**IsEmailActive** | string |(Yes, No, blank).  Set's the Email Active flag for Email.   *?? Defaults to Yes if not set.*  |
+|**Allow Bulk Email?** | string |(Yes, No, blank). Set's the Person's Email Preference setting to Email Allowed (Yes), or No Mass Emails (No).  *?? Defaults to Yes if not specified.*  |
+|**Gender** | string |(m/male f/female)  |
+|**Age** | int |*?? What happens is no DateOfBirth is specified?*  |
+|**DateOfBirth** | string |Parses to date.|
+|**MembershipDate** | string |Parses to date.|  
+|**SalvationDate** | string |Parses to date.|
+|**BaptismDate** | string |Parses to date.|  
+|**AnniversaryDate** | string |Parses to date.|  
+|**FirstVisit** | string |Parses to date.|  
+|**PreviousChurch** | string |Person Attribute.  |
+|**Occupation** | string |Person Attribute: Position.  |
+|**Employer** | string |Person Attribute.  |
+|**School** | string |Rock Defined Type: School (Sr., Jr., etc.)   |
+|**GeneralNote** | string |Rock Timeline general note.  |
+|**MedicalNote** | string |Rock Timeline private note.  |
+|**SecurityNote** | string |Rock Timeline private note.  |
+|**Facebook** | string |Person Attribute.  |
+|**Instagram** | string |Person Attribute.  |
+|**Twitter** | string |Person Attribute.  |
 
 You may add up another 89 columns of your own Person Attributes after the Twitter column.  These attributes will be added if they are not already set up.  
 
