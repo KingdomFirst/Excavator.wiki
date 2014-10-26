@@ -203,7 +203,7 @@ TODO: Insert pic: ExcavatorCSV-4.jpg  - a pic of a successful import.
 
 After Import you will need to allocate added Person Attributes to Attribute Categories in order to display them.  All new Person Attributes are imported with no allocated Attribute Category.
 
-''''**Hint:** 
+'''**Hint:** 
 Follow these steps to set up Rock to show Extended Attributes at the bottom of the Person Edit Page (Edit Individual):  
 1. Open an Edit Person page.  
 2. Open Page Zones.  
@@ -216,7 +216,7 @@ Follow these steps to set up Rock to show Extended Attributes at the bottom of t
 9. Select the Category of attribute values you want to display.  
 10. Click Save and refresh the page.  
 11. Repeat this process for as many of the Attribute Categories you want to display on the Edit Person page.  
-''''
+'''
 
 Follow these steps to check that Rock is loaded with all the defined values you need:  
 
