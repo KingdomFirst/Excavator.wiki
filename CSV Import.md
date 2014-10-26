@@ -85,7 +85,7 @@ The **Individual.csv** file should have the following columns:
 |**ConnectionStatus** | string |Rock Defined Type - Connection Status. (Visitor, Member, Attendee, etc.)  *?? Defaults to Visitor.*  |
 |**RecordStatus** | string |Rock Defined Type: Record Status (Active, Inactive).  *?? Defaults to Inactive.*  |
 |**IsDeceased** | string |(Yes/No/blank).  If Yes then RecordStatus will be set to Inactive.  |
-|**CreatedDate** | string |(parses to date). If not set then the date of import will be used.  *?? This will impact Rock's Length of Attendance badge values (how long someone has been at your church.*  |
+|**CreatedDate** | string |Parses to date. If not set then the date of import will be used.  *?? This will impact Rock's Length of Attendance badge values (how long someone has been at your church.*  |
 |**HomePhone** | string |*?? Formatting examples?*  |
 |**MobilePhone** | string ||  
 |**WorkPhone** | string || 
@@ -95,7 +95,7 @@ The **Individual.csv** file should have the following columns:
 |**IsEmailActive** | string |(Yes, No, blank).  Set's the Email Active flag for Email.   *?? Defaults to Yes if not set.*  |
 |**Allow Bulk Email?** | string |(Yes, No, blank). Set's the Person's Email Preference setting to Email Allowed (Yes), or No Mass Emails (No).  *?? Defaults to Yes if not specified.*  |
 |**Gender** | string |(m/male f/female)  |
-|**Age** | int |*?? What happens is no DateOfBirth is specified?*  |
+|**Age** | string |*?? What happens if no DateOfBirth is specified?*  |
 |**DateOfBirth** | string |Parses to date.|
 |**MembershipDate** | string |Parses to date.|  
 |**SalvationDate** | string |Parses to date.|
@@ -131,21 +131,23 @@ Each family listed in the **Family.csv** file will be added to the Group table i
 
 The **Family.csv** file should have these columns:   
 
-**FamilyId** - string - Mandatory.  Must be unique.   
-**FamilyName** - string  - Mandatory.  
-**Campus** - string - Must be a valid Rock Campus, e.g. Main Campus. You can use the Campus name (Main Campus) or the Campus code (MAIN).  
-**Address** - string  
-**Address2** - string  
-**City** - string  
-**State** - string - Rock Defined Type: Address State.  Must be a valid state for the country.  
-**ZipCode** - string  
-**Country** - string - Rock Defined Type: Countries.   Use the country code not the country name, e.g. US not United States.  
-**SecondaryAddress** - string  
-**SecondaryAddress2** - string  
-**SecondaryCity** - string  
-**SecondaryState** - string - Rock Defined Type: Address State.  Must be a valid state for the Secondary Country.  
-**SecondaryZipCode** - string  
-**SecondaryCountry** - string - Rock Define Type: Countries.   Use the country code not the country name, e.g. US not United States.  
+|Column  | Type  | Comment |
+|---------------|--------|-----------------------------------------------------------------------------|
+|**FamilyId** | string |Mandatory.  Must be unique.   |
+|**FamilyName** | string |Mandatory. |  
+|**Campus** | string |Must be a valid Rock Campus, e.g. Main Campus. You can use the Campus name (Main Campus) or the Campus code (MAIN).  |
+|**Address** | string || 
+|**Address2** | string ||  
+|**City** | string || 
+|**State** | string |Rock Defined Type: Address State.  Must be a valid state for the country.  |
+|**ZipCode** | string || 
+|**Country** | string |Rock Defined Type: Countries.   Use the country code not the country name, e.g. US not United States. | 
+|**SecondaryAddress** | string ||  
+|**SecondaryAddress2** | string ||  
+|**SecondaryCity** | string || 
+|**SecondaryState** | string |Rock Defined Type: Address State.  Must be a valid state for the Secondary Country.  |
+|**SecondaryZipCode** | string ||
+|**SecondaryCountry** | string | Rock Define Type: Countries.   Use the country code not the country name, e.g. US not United States.  |
 
 **Note:** The primary address will be loaded with an address type of 'Home.'  The secondary address will be loaded with an address type of 'Work.'  The 'Mailing' and 'Location' flags will be turned on for both addresses.  
 
