@@ -12,6 +12,7 @@ Do the columns have to have exactly the names as shown?
 Should I cull my data before I bring it across, or just bring over everybody?
 
 How to extend Excavator to import with my [XYZ] ChMS database type?
+
 <i>Simple version:</i><br>
 1.  Download the zipped copy of Excavator from GitHub and rewrite the Excavator.Example project<br>
 2.  Build or copy the compiled library (Excavator.Example.dll) to Excavator\bin<br>
