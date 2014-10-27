@@ -1,6 +1,6 @@
 **Checked out to ElimAdmin**
 
-EXCAVATOR.CSV STATUS: Beta. 
+EXCAVATOR.CSV STATUS: Beta.  
 DOC ﻿STATUS: Draft 
 
 TODO: Saves pics to github
@@ -233,14 +233,15 @@ https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-Succes
 
 ## <a name="Notes"></a>Import Notes & Tips
 
-**Should I cull my data before I bring it across, or just bring over everybody?**
+**Should I cull my data before I bring it across, or just bring over everybody?**  
 This is a matter of personal choice.  Here are some things to consider:  
 * You could just bring over everybody if you're in a hurry to get going, then merge unwanted people to a TO DELETE person to get rid of them.  
 * It is much quicker to purge your data in a spreadsheet.  
 * If you track visit dates, you could use Excel to set an inactive status on anyone who hasn't attended in the last 3 years.  
 * The downside of not bringing it over is feeling like a big church whenever someone makes a return visit.  They think, "I already did this" when we want them to feel welcomed and remembered.  
-* Here is someone else's experience: *We went through the process of culling our data and ultimately we decided to bring it all over.  We have about 10 years worth of person data and Rock enables us to easily deactivate people or assign an inactive status.  Plus there's no extra cost per person like there is with other systems."
+* Here is someone else's experience: *We went through the process of culling our data and ultimately we decided to bring it all over.  We have about 10 years worth of person data and Rock enables us to easily deactivate people or assign an inactive status.  Plus there's no extra cost per person like there is with other systems."*
 
+**Why can't I see the Person Attributes values I've imported?**  
 After Import you will need to allocate added Person Attributes to Attribute Categories in order to display them.  All new Person Attributes added by Excavator as a part of the import process are added with no allocated Attribute Category.
 
 >**Hint:** 
