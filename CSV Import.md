@@ -3,9 +3,11 @@
 EXCAVATOR.CSV STATUS: Beta. 
 DOC ﻿STATUS: Draft 
 
-TODO: Insert pic: ExcavatorCSV-Import.jpg  
+TODO: Saves pics to github
 TODO: Answer questions in *?? italics*.  
 TODO: Consolidate FAQ page questions.
+
+https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-Import.jpg
 
 ## Intro  
 This documentation applies to the import of data into Rock using CSV (comma separated value) files.  These are text files where columns of data are separated by commas.  These files can be prepared in Excel, and saved in CSV format, or they can be prepared in any text editor.
@@ -33,10 +35,12 @@ Excavator CSV currently supports the following:
 - Household locations  
 
 ## <a name="WhatIsInDevelopment"></a>What's In Development?
-TODO: document what we plan to support
+
+Transactions (maybe).
 
 ## <a name="WhatWontBeCovered"></a>What Won't Be Covered?
-TODO: document what won't be covered
+
+Everything else.
 
 ## <a name="GeneralImportRules"></a>General Import Rules
 The following general import rules apply:  
@@ -45,21 +49,15 @@ TODO: Review this list of import rules for accuracy and completeness.
 TODO: Make sure the list of Defined Types is complete throughout.
 
 * Your CSV file must have a column header line.  
-* Columns must be in the exact order shown below.  
-* Pre-defined attributes have a set of values in Rock; for example, Prefix, Marital Status, State, Country.  If you have additional values in your data, you should add them to the default list before starting the import.  
-* Custom attributes will be added to the appropriate person.  If the person attribute does not exist, it will be created with the header name.  
-* FamilyId must be a unique identifier.  
-* PersonId must be a unique identifier.  
-* Dates can be formatted as MM/DD/YYYY or MM/DD/YY, but we recommend using the standard [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) format: YYYY-MM-DD.  
+* Columns must be in the exact order shown.  
 * The CSV file must use "," as the separator.  If you have fields that contain a ",", then the field content must be enclosed in quotes, e.g. "Flat 1, This Street".  
-* Excavator does not do any duplicate checking for individuals.  It is up to you to ensure that each Family and Individual in your files is unique.
-* Excavator ignores any family groups (both the Family.csv line and any individuals in Individuals.csv that have that FamilyId) if the FamilyID is already found in the database.
-* Excavator does, however, check that the FamilyId and the PersonId are unique.  *?? What does it do if it finds a duplicate or a record already existing in the db with one of these values?*
-* Make sure you don't have the import files open when you try to run Excavator - Excavator wont run if you do.
-
-***Reminder:*** before you import your files make sure you have entered corresponding values in the Rock Defined Type lists for all your matching values.  This includes Title, Suffix, MaritalStatus, FamilyRole, ConnectionStatus.   
-
-*?? If you don't do this, this will happen: ...?*  
+* Pre-defined attributes have a set of values in Rock.  If you have additional values in your data, you should add them to the default list **before** starting the import.  
+>This applies to Prefix (Title), Suffix, Marital Status, Connection Status, Record Status, School, State, Country and Campus.
+* Custom attributes will be added to the appropriate person.  If the person attribute does not exist, it will be created with the column header name (e.g. 'MyNewAttribute', or 'My New Attribute').
+* FamilyId must be a unique for each family.  
+* PersonId must be a unique for each individual.
+* It is up to you to ensure that each Family and Individual in your files is unique.
+* Dates can be formatted as MM/DD/YYYY or MM/DD/YY, but we recommend using the standard [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) format: YYYY-MM-DD.  
 
 ## <a name="IndividualInformation"></a>How to Prepare Individual Information
 
@@ -72,31 +70,31 @@ The **Individual.csv** file should have the following columns:
 |Column  | Type  | Comment |
 |---------------|--------|-----------------------------------------------------------------------------|
 |**FamilyId** | string | Mandatory.  Must be unique for each family.  |
-|**FamilyName** | string |For when there is no separate family, this will be used as the Family name.  |
+|**FamilyName** | string |Used to set the Family Group name.  |
 |**PersonId** | string |Mandatory.  Must be unique.  |
 |**Prefix** | string  |Rock Defined Type: Title (Mr., Mrs. etc). Punctuation will be ignored: Mr and Mr. are treated the same.  |
 |**FirstName** | string |Mandatory.  |
-|**NickName** | string |The Rock Nickname will default to FirstName if no NickName is given.  |
+|**NickName** | string |The Rock Nickname.  Will default to FirstName if no NickName is given.  |
 |**MiddleName** | string |
 |**LastName** | string |Mandatory.  |
 |**Suffix** | string |Rock Defined Type: Suffix (Sr., Jr., etc.).  |
 |**FormerName** | string |Person Attribute: FormerName.  |
-|**FamilyRole** | string |Either 'Adult' or 'Child'.     *?? Visitor?  Defaults to what if not set?* |
-|**MaritalStatus** | string |Rock Defined Type: Marital Status (Married, Single, etc.)  *?? Defaults to Single?*  |
-|**ConnectionStatus** | string |Rock Defined Type - Connection Status. (Visitor, Member, Attendee, etc.)  *?? Defaults to Visitor.*  |
-|**RecordStatus** | string |Rock Defined Type: Record Status (Active, Inactive).  *?? Defaults to Inactive.*  |
+|**FamilyRole** | string |Either 'Adult' or 'Child'. |
+|**MaritalStatus** | string |Rock Defined Type: Marital Status (Married, Single, etc.)  |
+|**ConnectionStatus** | string |Rock Defined Type - Connection Status. (Visitor, Member, Attendee, etc.)  |
+|**RecordStatus** | string |Rock Defined Type: Record Status (Active, Inactive).   |
 |**IsDeceased** | string |(Yes/No/blank).  If Yes then RecordStatus will be set to Inactive.  |
-|**CreatedDate** | string |Parses to date. If not set then the date of import will be used.  *?? This will impact Rock's Length of Attendance badge values (how long someone has been at your church.*  |
-|**HomePhone** | string |*?? Formatting examples?*  |
+|**CreatedDate** | string |Parses to date. If not set then the date of import will be used.  **Note:** This will impact Rock's Length of Attendance badge values (how long someone has been at your church.  |
+|**HomePhone** | string ||
 |**MobilePhone** | string ||  
 |**WorkPhone** | string || 
-|**SMS Allowed?** | string |(Yes, No, blank).  Set's the SMS Allowed flag for the MobilePhone number only.   *?? What does blank equate to? Yes or No?  Defaults to Yes if not specified.*  |
+|**SMS Allowed?** | string |(Yes, No, blank).  Set's the SMS Allowed flag for the MobilePhone number only.  Defaults to 'No' if not specified.  |
 |**Email** |string || 
 |**SecondaryEmail** | string |Person Attribute.  |
-|**IsEmailActive** | string |(Yes, No, blank).  Set's the Email Active flag for Email.   *?? Defaults to Yes if not set.*  |
-|**Allow Bulk Email?** | string |(Yes, No, blank). Set's the Person's Email Preference setting to Email Allowed (Yes), or No Mass Emails (No).  *?? Defaults to Yes if not specified.*  |
-|**Gender** | string |(m/male f/female)  |
-|**Age** | string |*?? What happens if no DateOfBirth is specified?*  |
+|**IsEmailActive** | string |(Yes, No, blank).  Set's the Email Active flag for Email.   Defaults to 'Yes' (Email Active) if not set.  |
+|**Allow Bulk Email?** | string |(Yes, No, blank). Set's the Person's Email Preference setting to Email Allowed (Yes), or No Mass Emails (No).  Defaults to 'Yes' (Email Allowed) if not set.  |
+|**Gender** | string |m/male f/female - not case sensitive.  |
+|**Age** | string |Not used.  |
 |**DateOfBirth** | string |Parses to date.|
 |**MembershipDate** | string |Parses to date.|  
 |**SalvationDate** | string |Parses to date.|
@@ -116,13 +114,15 @@ The **Individual.csv** file should have the following columns:
 
 You may add up another 89 columns of your own Person Attributes after the Twitter column.  These attributes will be added if they are not already set up.  
 
+Excavator will not set up any new Person Attributes if there are no values in any of the rows for that column.
+
 The maximum number of columns in the Individual.csv file is 131.  
+*** ?? Is this correct? 
 
-If you would prefer to save the notes fields (GeneralNote, MedicalNote, SecurityNote) as Person Attributes, not as Timeline notes, then use Person Attribute columns with different names.  For example, to add a medical note field that you can view in Extended Attributes and display in the Childhood Information group, than add a column named something different, like 'Note-Medical.'  This will then be saved as a Person Attribute which you can allocate to the Childhood Information group.  
+>**Hint:** If you would prefer to save the notes fields (GeneralNote, MedicalNote, SecurityNote) as Person Attributes, not as Timeline notes, then use Person Attribute columns with different names.  For example, to add a medical note field that you can view in Extended Attributes and display in the Childhood Information group, than add a column named something different, like 'Note-Medical.'  This will then be saved as a Person Attribute which you can allocate to the Childhood Information group.  
 
-But what if you don't use one of the Person Attributes that are included in the Individual.csv file, like 'FormerName' or 'SalvationDate'?  That's fine: just leave that column empty and the attribute will not be created.
-
-*?? Confirm that Excavator will not set up any Person Attributes if there are no values in any of the rows for that column.*
+**What if you don't use one of the Person Attributes that are included in the Individual.csv file, like 'FormerName' or 'SalvationDate'?**  
+That's fine: just leave that column empty and the attribute will not be created.
 
 ## <a name="FamilyInformation"></a>How to Prepare Family Information
 
@@ -174,31 +174,38 @@ Follow these steps to import your files:
 1. Prepare your **Family.csv** and **Individual.csv** files ready for import.
 
 2. Run **Excavator.exe**.  
-TODO: Insert pic: ExcavatorCSV-1.jpg
+
+> **Hint:** Make sure you don't have the import files open when you try to run Excavator - you will get an error message if you do.
+
+https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-FrontPage.jpg
 
 3. Make sure 'CSV' download is selected.
 
 4. Click **Upload**.  Select your files for import and click Open.  You should get a green message, "Successfully read import file."
 
 5. Click **Connect**.  This will open a dialog box where you specify the connection details for your database.  Enter the address of your database (e.g. rockrms.com, or localhost), the name of your database, and a user name and password to access the database. Click OK.  If a connect can be established you will be given a green message saying 'Successfully connected to the Rock database.'  
-TODO: Insert pic: ExcavatorCSV-SQLConnection.jpg  
+
+https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-SQLConnection.jpg
   
 5. Click Next.
 
 6. You can preview your data if you want to.  Click Next.  
-TODO: Insert pic: ExcavatorCSV-2.jpg
+
+https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-Preview.jpg
 
 7. Enter the User who will be running the import - e.g. Admin.
 
 8. Copy the PasswordKey and PasswordEncryption values from your web.config file in the root of your web site.  Do not include quotes.  
-TODO: Insert pic: ExcavatorCSV-3.jpg
+
+https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-ImportConfig.jpg
 
 9. Click Next.  This will start the import.
 
 10. If something goes wrong an error message will be displayed.  The error message will be copied to a log file in the Log subdirectory where you installed Excavator.exe.  Click the 'OK' at the bottom of the error message to close the error screen.  If an error occurs like this then NO changes will be made to your database: the source or the cause of the error will need to be fixed in order to proceed.  
 
 11. If all goes well, you will see a screen like this:  
-TODO: Insert pic: ExcavatorCSV-4.jpg  - a pic of a successful import.
+
+https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-Success.jpg
 
 12. Click Close.
 
@@ -206,20 +213,20 @@ TODO: Insert pic: ExcavatorCSV-4.jpg  - a pic of a successful import.
 
 After Import you will need to allocate added Person Attributes to Attribute Categories in order to display them.  All new Person Attributes added by Excavator as a part of the import process are added with no allocated Attribute Category.
 
-> **Hint:** 
-> Follow these steps to set up Rock to show Extended Attributes at the bottom of the Person Edit Page (Edit Individual):  
+>**Hint:** 
+>Follow these steps to set up Rock to show Extended Attributes at the bottom of the Person Edit Page (Edit Individual):  
 >
-> 1. Open an Edit Person page.  
-> 2. Open Page Zones.  
-> 3. Expand the Page Blocks for the Main page zone.  
-> 4. Add a Page Zone.  Give it the name of your Attribute Category, and select 'Attribute Values' (from under CRM > Person Details group.)  
-> 5. Click Save and Done.  
-> 6. Refresh the screen.  
-> 7. Open the page's Block Configuration.  
-> 8. Open the Block Properties for the newly added block.  
-> 9. Select the Category of attribute values you want to display.  
-> 10. Click Save and refresh the page.  
-> 11. Repeat this process for as many of the Attribute Categories you want to display on the Edit Person page.  
+>1. Open an Edit Person page.  
+>2. Open Page Zones.  
+>3. Expand the Page Blocks for the Main page zone.  
+>4. Add a Page Zone.  Give it the name of your Attribute Category, and select 'Attribute Values' (from under CRM > Person Details group.)  
+>5. Click Save and Done.  
+>6. Refresh the screen.  
+>7. Open the page's Block Configuration.  
+>8. Open the Block Properties for the newly added block.  
+>9. Select the Category of attribute values you want to display.  
+>10. Click Save and refresh the page.  
+>11. Repeat this process for as many of the Attribute Categories you want to display on the Edit Person page.  
 
 Follow these steps to check that Rock is loaded with all the defined values you need:  
 TODO: add instructions
@@ -283,10 +290,8 @@ Now, whenever you edit this person's extended attributes you will have a drop do
 
 ## <a name="Bugs"></a>How to Report Bugs or Make Enhancement Requests
 
-If something goes wrong you can log an issue by following these steps:
-
-TODO: add instructions.  
+If something goes wrong you can log an issue [here](https://github.com/NewSpring/Excavator/issues).
 
 If you want to make a suggestion follow these steps:  
 
-TODO: add instructions.  
+You can log an enhancement request [here](https://github.com/NewSpring/Excavator/issues).
