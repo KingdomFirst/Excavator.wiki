@@ -230,26 +230,26 @@ To import 100 families and 100 individuals takes around 12 minutes.
 **Can I run multiple imports?**  
 Yes - as long as each import batch has unique FamilyIds and PersonIds.  Excavator will abort with an error if it encounters a FamilyId that has already been imported.
 
->If you do need to run imports at a later date...
+>**Hint:** If you do need to run imports at a later date...
 >
 >**How can I check if I have already added this family or this person?**  
 >Follow these steps to check if you have already added a family or a person.  Note this checking is only based on FamilyId and PersonId.
 >
->How to check if any of your PersonId's already exist in your db.  
+>Check if any of your PersonId's already exist in your db.  
 >Run the SQL:  
 >
->   select foreignid,nickname,surname from person where foreignid is not null order by foreignid
+>        select foreignid,nickname,surname from person where foreignid is not null order by foreignid
 >
->Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between PersonId and foreignid.  If you find a match - this PersonID already exsts in your database.  This person will not be added to the database again.
+>Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between PersonId and foreignid.  If you find a match - this PersonID already exsts in your database.  
 >
->How to check if any of your FamilyId's already exist in your db.  
+>Check if any of your FamilyId's already exist in your db.  
 >Run the SQL:
 >
->    select foreignid,name from [group] where grouptypeid=10 and foreignid is not null order by foreignid
+>        select foreignid,name from [group] where grouptypeid=10 and foreignid is not null order by foreignid
 >
->Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between FamilyId and foreignid.  If you find a match - this FamilyId already exists in your database.  This family will not be added to the database again.
+>Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between FamilyId and foreignid.  If you find a match - this FamilyId already exists in your database.  
 
-**Can I import only the Family.csv file, or only the Individual.csv file?**
+**Can I import only the Family.csv file, or only the Individual.csv file?**  
 Do not import only the Family.csv file by itself.  There is no way you can add people to the family groups later.  
 You can import the Individual.csv file by itself.  This will add a family group with the family name in the Individual.csv file but the family will have no campus links and no addresses.
 
