@@ -4,7 +4,6 @@ EXCAVATOR.CSV STATUS: Beta.
 DOC ﻿STATUS: Draft 
 
 TODO: Saves pics to github
-TODO: Consolidate FAQ page questions.
 
 https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-Import.jpg
 
@@ -196,10 +195,8 @@ Follow these steps to import your files:
 1. Prepare your **Family.csv** and **Individual.csv** files ready for import.
 
 2. Run **Excavator.exe**.  
-
+https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-FrontPage.jpg  
 > **Hint:** Make sure you don't have the import files open when you try to run Excavator - you will get an error message if you do.
-
-https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-FrontPage.jpg
 
 3. Make sure 'CSV' download is selected.
 
@@ -276,14 +273,14 @@ Yes - as long as each import batch has unique FamilyIds and PersonIds.  Excavato
 >Check if any of your PersonId's already exist in your db.  
 >Run the SQL:  
 >
->    select foreignid,nickname,surname from person where foreignid is not null order by foreignid
+> >   select foreignid,nickname,surname from person where foreignid is not null order by foreignid
 >
 >Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between PersonId and foreignid.  If you find a match - this PersonID already exsts in your database.  
 >
 >Check if any of your FamilyId's already exist in your db.  
 >Run the SQL:
 >
->    select foreignid,name from [group] where grouptypeid=10 and foreignid is not null order by foreignid
+> >   select foreignid,name from [group] where grouptypeid=10 and foreignid is not null order by foreignid
 >
 >Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between FamilyId and foreignid.  If you find a match - this FamilyId already exists in your database.  
 
@@ -291,7 +288,7 @@ Yes - as long as each import batch has unique FamilyIds and PersonIds.  Excavato
 Do not import only the Family.csv file by itself.  There is no way you can add people to the family groups later.  
 You can import the Individual.csv file by itself.  This will add a family group with the family name in the Individual.csv file but the family will have no campus links and no addresses.
 
-**How can a flag a person that I need to follow up after the import?**
+**How can I flag a person that I need to follow up after the import?**  
 If you want to flag a person or family for follow up action after the import you could do this:
 
 1. Add these columns to your Individual.csv file: ActionRequired, ActionRequiredComment.  
@@ -300,7 +297,7 @@ If you want to flag a person or family for follow up action after the import you
 4. Set up a data view to select Individuals where ActionRequired is equal to Yes.  
 5. Create a report based on this data view listing the ActionRequiredComment.  
 
-**How can I import lists?**
+**How can I import lists?**  
 Follow these steps if you want to import lists of values.  For example:  
 T-shirt size: Small,Medium,Large,XLarge  
 Favorite t-shirt color: Red,Blue,Green,White,Black  
@@ -308,15 +305,15 @@ Favorite t-shirt color: Red,Blue,Green,White,Black
 1. Add the columns to your Individual.csv file: T-shirt Size, T-shirt Color.  
 2. Set each individual's values from your data.  
 3. You can allow the import to create the Person Attributes, or you can set them up prior to the import.  
-4. The import will give the attribute a Type of 'Text.'  After the import (or before if you set up the attribute prior to import), modify the Person Attribute, change the type from Text to 'Single Select' or 'Multi-Select', and add the list of possible values - e.g. 'Red,Blue,Green,White,Black' for 'Favorite T-shirt Color'.
+4. The import will give the attribute a Type of 'Text.'  After the import (or before if you set up the attribute prior to import), modify the Person Attribute, change the type from Text to 'Single-Select' or 'Multi-Select', and add the list of possible values - e.g. 'Red,Blue,Green,White,Black' for 'Favorite T-shirt Color'.
 
 Now, whenever you edit this person's extended attributes you will have a drop down showing the possible values for these attributes.
 
-**Important!**   
-
-* If you do not add all the list possibilities to the Person Attribute Values (e.g. you only add 'Red,Blue,Green,White', and someone has a value of 'Black', their attribute will not be displayed when you view their Extended Attributes, and they will lose this value when this Extended Attribute is next saved.
-
-* If you are importing lists of multi-select values, e.g. "Red,Blue" (this person's favorite T-shirt colors are red AND blue), or "Has done course 1,Has done course 2", then make sure there is no space after the comma.  I.e. don't do this: "Red, Blue" (note the space after the comma).  
+>**Important!**   
+>
+*> If you do not add all the list possibilities to the Person Attribute Values (e.g. you only add 'Red,Blue,Green,White', and someone has a value of 'Black', their attribute will not be displayed when you view their Extended Attributes, and they will lose this value when this Extended Attribute is next saved.
+>
+>* If you are importing lists of multi-select values, e.g. "Red,Blue" (this person's favorite T-shirt colors are red AND blue), or "Has done course 1,Has done course 2", then make sure there is no space after the comma.  I.e. don't do this: "Red, Blue" (note the space after the comma).  
 
 
 ## <a name="Bugs"></a>How to Report Bugs or Make Enhancement Requests
