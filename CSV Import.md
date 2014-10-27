@@ -4,7 +4,6 @@ EXCAVATOR.CSV STATUS: Beta.
 DOC ﻿STATUS: Draft 
 
 TODO: Saves pics to github
-TODO: Answer questions in *?? italics*.  
 TODO: Consolidate FAQ page questions.
 
 https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-Import.jpg
@@ -140,7 +139,7 @@ You may add up another 89 columns of your own Person Attributes after the Twitte
 Excavator will not set up any new Person Attributes if there are no values in any of the rows for that column.
 
 The maximum number of columns in the Individual.csv file is 131.  
-*** ?? Is this correct? ***
+TODO: Confirm this number is correct. 
 
 >**Hint:** If you would prefer to save the notes fields (GeneralNote, MedicalNote, SecurityNote) as Person Attributes, not as Timeline notes, then use Person Attribute columns with different names.  For example, to add a medical note field that you can view in Extended Attributes and display in the Childhood Information group, than add a column named something different, like 'Note-Medical.'  This will then be saved as a Person Attribute which you can allocate to the Childhood Information group.  
 
@@ -233,6 +232,14 @@ https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-Succes
 12. Click Close.
 
 ## <a name="Notes"></a>Import Notes & Tips
+
+**Should I cull my data before I bring it across, or just bring over everybody?**
+This is a matter of personal choice.  Here are some things to consider:  
+* You could just bring over everybody if you're in a hurry to get going, then merge unwanted people to a TO DELETE person to get rid of them.  
+* It is much quicker to purge your data in a spreadsheet.  
+* If you track visit dates, you could use Excel to set an inactive status on anyone who hasn't attended in the last 3 years.  
+* The downside of not bringing it over is feeling like a big church whenever someone makes a return visit.  They think, "I already did this" when we want them to feel welcomed and remembered.  
+* Here is someone else's experience: *We went through the process of culling our data and ultimately we decided to bring it all over.  We have about 10 years worth of person data and Rock enables us to easily deactivate people or assign an inactive status.  Plus there's no extra cost per person like there is with other systems."
 
 After Import you will need to allocate added Person Attributes to Attribute Categories in order to display them.  All new Person Attributes added by Excavator as a part of the import process are added with no allocated Attribute Category.
 
