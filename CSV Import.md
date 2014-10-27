@@ -3,7 +3,9 @@
 EXCAVATOR.CSV STATUS: Beta.  
 DOC ﻿STATUS: Draft 
 
-TODO: Saves pics to github
+TODO: Proofread for accuracy.
+TODO: Saves pics to githubuser.
+TODO: Confirm the 'How to download' is the actual way to download Excavator.CSV.
 
 https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-Import.jpg
 
@@ -42,9 +44,6 @@ Everything else.
 
 ## <a name="GeneralImportRules"></a>General Import Rules
 The following general import rules apply:  
-
-TODO: Review this list of import rules for accuracy and completeness.  
-TODO: Make sure the list of Defined Types is complete throughout.
 
 * Your CSV file must have a column header line.  
 * Columns must be in the exact order shown.  
@@ -138,7 +137,6 @@ You may add up another 89 columns of your own Person Attributes after the Twitte
 Excavator will not set up any new Person Attributes if there are no values in any of the rows for that column.
 
 The maximum number of columns in the Individual.csv file is 131.  
-TODO: Confirm this number is correct. 
 
 >**Hint:** If you would prefer to save the notes fields (GeneralNote, MedicalNote, SecurityNote) as Person Attributes, not as Timeline notes, then use Person Attribute columns with different names.  For example, to add a medical note field that you can view in Extended Attributes and display in the Childhood Information group, than add a column named something different, like 'Note-Medical.'  This will then be saved as a Person Attribute which you can allocate to the Childhood Information group.  
 
@@ -177,8 +175,6 @@ The **Family.csv** file should have these columns:
 
 Follow these steps to download and install the Excavator:
 
-TODO: Confirm this is the actual way to download Excavator.CSV.
-
 1. Go to the [Download Excavator](https://github.com/NewSpring/Excavator/blob/master/Excavator.zip) page.  Right click the 'View the full file' link, and select 'Save link as'.  Specify where, on your PC, you want to save the Excavator.zip file.
 
 2. Unzip the downloaded Excavator file.  You will have these four files:  
@@ -203,19 +199,16 @@ https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-FrontP
 4. Click **Upload**.  Select your files for import and click Open.  You should get a green message, "Successfully read import file."
 
 5. Click **Connect**.  This will open a dialog box where you specify the connection details for your database.  Enter the address of your database (e.g. rockrms.com, or localhost), the name of your database, and a user name and password to access the database. Click OK.  If a connect can be established you will be given a green message saying 'Successfully connected to the Rock database.'  
-
 https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-SQLConnection.jpg
   
 5. Click Next.
 
 6. You can preview your data if you want to.  Click Next.  
-
 https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-Preview.jpg
 
 7. Enter the User who will be running the import - e.g. Admin.
 
-8. Copy the PasswordKey and PasswordEncryption values from your web.config file in the root of your web site.  Do not include quotes.  
-
+8. Copy the PasswordKey and PasswordEncryption values from your web.config file in the root of your web site.  Do not include quotes.   
 https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-ImportConfig.jpg
 
 9. Click Next.  This will start the import.
@@ -223,7 +216,6 @@ https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-Import
 10. If something goes wrong an error message will be displayed.  The error message will be copied to a log file in the Log subdirectory where you installed Excavator.exe.  Click the 'OK' at the bottom of the error message to close the error screen.  If an error occurs like this then NO changes will be made to your database: the source or the cause of the error will need to be fixed in order to proceed.  
 
 11. If all goes well, you will see a screen like this:  
-
 https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-Success.jpg
 
 12. Click Close.
@@ -238,29 +230,8 @@ This is a matter of personal choice.  Here are some things to consider:
 * The downside of not bringing it over is feeling like a big church whenever someone makes a return visit.  They think, "I already did this" when we want them to feel welcomed and remembered.  
 * Here is someone else's experience: *We went through the process of culling our data and ultimately we decided to bring it all over.  We have about 10 years worth of person data and Rock enables us to easily deactivate people or assign an inactive status.  Plus there's no extra cost per person like there is with other systems."*
 
-**Why can't I see the Person Attributes values I've imported?**  
-After Import you will need to allocate added Person Attributes to Attribute Categories in order to display them.  All new Person Attributes added by Excavator as a part of the import process are added with no allocated Attribute Category.
-
->**Hint:** 
->Follow these steps to set up Rock to show Extended Attributes at the bottom of the Person Edit Page (Edit Individual):  
->
->1. Open an Edit Person page.  
->2. Open Page Zones.  
->3. Expand the Page Blocks for the Main page zone.  
->4. Add a Page Zone.  Give it the name of your Attribute Category, and select 'Attribute Values' (from under CRM > Person Details group.)  
->5. Click Save and Done.  
->6. Refresh the screen.  
->7. Open the page's Block Configuration.  
->8. Open the Block Properties for the newly added block.  
->9. Select the Category of attribute values you want to display.  
->10. Click Save and refresh the page.  
->11. Repeat this process for as many of the Attribute Categories you want to display on the Edit Person page.  
-
-
-
-
 **How long does the import take?**  
-To import 100 families and 100 individuals takes around 12 minutes.
+To import 100 families and 100 individuals takes around 12 minutes.  
 
 **Can I run multiple imports?**  
 Yes - as long as each import batch has unique FamilyIds and PersonIds.  Excavator will abort with an error if it encounters a FamilyId that has already been imported.
@@ -311,15 +282,33 @@ Now, whenever you edit this person's extended attributes you will have a drop do
 
 >**Important!**   
 >
-*> If you do not add all the list possibilities to the Person Attribute Values (e.g. you only add 'Red,Blue,Green,White', and someone has a value of 'Black', their attribute will not be displayed when you view their Extended Attributes, and they will lose this value when this Extended Attribute is next saved.
+>* If you do not add all the list possibilities to the Person Attribute Values (e.g. you only add 'Red,Blue,Green,White', and someone has a value of 'Black', their attribute will not be displayed when you view their Extended Attributes, and they will lose this value when this Extended Attribute is next saved.
 >
 >* If you are importing lists of multi-select values, e.g. "Red,Blue" (this person's favorite T-shirt colors are red AND blue), or "Has done course 1,Has done course 2", then make sure there is no space after the comma.  I.e. don't do this: "Red, Blue" (note the space after the comma).  
+
+**Why can't I see the Person Attributes values I've imported?**  
+After Import you will need to allocate added Person Attributes to Attribute Categories in order to display them.  All new Person Attributes added by Excavator as a part of the import process are added with no allocated Attribute Category.
+
+>**Hint:** 
+>Follow these steps to set up Rock to show Extended Attributes at the bottom of the Person Edit Page (Edit Individual):  
+>
+>1. Open an Edit Person page.  
+>2. Open Page Zones.  
+>3. Expand the Page Blocks for the Main page zone.  
+>4. Add a Page Zone.  Give it the name of your Attribute Category, and select 'Attribute Values' (from under CRM > Person Details group.)  
+>5. Click Save and Done.  
+>6. Refresh the screen.  
+>7. Open the page's Block Configuration.  
+>8. Open the Block Properties for the newly added block.  
+>9. Select the Category of attribute values you want to display.  
+>10. Click Save and refresh the page.  
+>11. Repeat this process for as many of the Attribute Categories you want to display on the Edit Person page.  
+
+
 
 
 ## <a name="Bugs"></a>How to Report Bugs or Make Enhancement Requests
 
 If something goes wrong you can log an issue [here](https://github.com/NewSpring/Excavator/issues).
-
-If you want to make a suggestion follow these steps:  
 
 You can log an enhancement request [here](https://github.com/NewSpring/Excavator/issues).
