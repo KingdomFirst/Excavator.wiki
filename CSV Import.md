@@ -238,14 +238,14 @@ Yes - as long as each import batch has unique FamilyIds and PersonIds.  Excavato
 >Check if any of your PersonId's already exist in your db.  
 >Run the SQL:  
 >
->        select foreignid,nickname,surname from person where foreignid is not null order by foreignid
+>    select foreignid,nickname,surname from person where foreignid is not null order by foreignid
 >
 >Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between PersonId and foreignid.  If you find a match - this PersonID already exsts in your database.  
 >
 >Check if any of your FamilyId's already exist in your db.  
 >Run the SQL:
 >
->        select foreignid,name from [group] where grouptypeid=10 and foreignid is not null order by foreignid
+>    select foreignid,name from [group] where grouptypeid=10 and foreignid is not null order by foreignid
 >
 >Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between FamilyId and foreignid.  If you find a match - this FamilyId already exists in your database.  
 
