@@ -49,15 +49,15 @@ The following general import rules apply:
 * Columns must be in the exact order shown.  
 * The CSV file must use "," as the separator.  If you have fields that contain a ",", then the field content must be enclosed in quotes, e.g. "Flat 1, This Street".  
 * Pre-defined attributes have a set of values in Rock.  If you have additional values in your data, you should add them to the default list **before** starting the import.  
->This applies to Prefix (Title), Suffix, Marital Status, Connection Status, Record Status, School, State, Country and Campus.
+This applies to Prefix (Title), Suffix, Marital Status, Connection Status, Record Status, School, State, Country and Campus.
 
 >**Hint:** You can run the following SQL commands to confirm that Rock is loaded with all the defined values you need:  
 >
 >For Campus:
->select * from campus;
+>>select * from campus;
 >
 >For all the others:
-select * from definedvalue where definedtypeid = {ID} order by [order];
+>>select * from definedvalue where definedtypeid = {ID} order by [order];
 >
 >Replace {ID} with one of these IDs:
 >
