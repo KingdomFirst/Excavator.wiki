@@ -262,6 +262,19 @@ If you want to flag a person or family for follow up action after the import you
 4. Set up a data view to select Individuals where ActionRequired is equal to Yes.  
 5. Create a report based on this data view listing the ActionRequiredComment.  
 
+**How can I import lists?**
+Follow these steps if you want to import lists of values.  For example:  
+T-shirt size: Small,Medium,Large,XLarge  
+Favorite t-shirt color: Red,Blue,Green,White,Black  
+
+1. Add the columns to your Individual.csv file: T-shirt Size, T-shirt Colour.  
+2. Set each individual's values from your data.  
+3. You can allow the import to create the Person Attributes, or you can set them up prior to the import.  
+4. The import will give the attribute a Type of 'Text.'  After the import (or before if you set up the attribute prior to import), modify the Person Attribute, change the type from Text to 'Single Select' or 'Multiple Select', and add the list of possible values - e.g. 'Red,Blue,Green,White,Black' for 'Favorite T-shirt Color'.
+
+Now, whenever you edit this person's extended attributes you will have a drop down showing the possible values for these attributes.
+
+
 ## <a name="Bugs"></a>How to Report Bugs or Make Enhancement Requests
 
 If something goes wrong you can log an issue by following these steps:
