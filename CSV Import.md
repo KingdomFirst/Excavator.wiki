@@ -1,7 +1,4 @@
-**Checked out to ElimAdmin**
-
-EXCAVATOR.CSV STATUS: Beta.  
-DOC ﻿STATUS: Draft 
+DOC ﻿STATUS: Final Draft 
 
 TODO: Proofread for accuracy.  
 TODO: Saves pics to githubuser.  
@@ -74,9 +71,8 @@ This applies to Prefix (Title), Suffix, Marital Status, Connection Status, Recor
 >| 45 | Countries  
 
 * Custom attributes will be added to the appropriate person.  If the person attribute does not exist, it will be created with the column header name (e.g. 'MyNewAttribute', or 'My New Attribute').
-* FamilyId must be a unique for each family.  
-* PersonId must be a unique for each individual.
-* It is up to you to ensure that each Family and Individual in your files is unique.
+* FamilyId must be unique for each family.  
+* PersonId must be unique for each individual.
 * Dates can be formatted as MM/DD/YYYY or MM/DD/YY, but we recommend using the standard [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) format: YYYY-MM-DD.  
 
 ## <a name="IndividualInformation"></a>How to Prepare Individual Information
@@ -224,11 +220,11 @@ https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-Succes
 
 **Should I cull my data before I bring it across, or just bring over everybody?**  
 This is a matter of personal choice.  Here are some things to consider:  
-* You could just bring over everybody if you're in a hurry to get going, then merge unwanted people to a TO DELETE person to get rid of them.  
+* You could just bring over everybody if you're in a hurry to get going, then either make unwanted people inactive, or merge them to a 'TO DELETE' person to get rid of them.  
 * It is much quicker to purge your data in a spreadsheet.  
 * If you track visit dates, you could use Excel to set an inactive status on anyone who hasn't attended in the last 3 years.  
 * The downside of not bringing it over is feeling like a big church whenever someone makes a return visit.  They think, "I already did this" when we want them to feel welcomed and remembered.  
-* Here is someone else's experience: *We went through the process of culling our data and ultimately we decided to bring it all over.  We have about 10 years worth of person data and Rock enables us to easily deactivate people or assign an inactive status.  Plus there's no extra cost per person like there is with other systems."*
+* Here is someone else's experience: *"We went through the process of culling our data and ultimately we decided to bring it all over.  We have about 10 years worth of person data and Rock enables us to easily deactivate people or assign an inactive status.  Plus there's no extra cost per person like there is with other systems."*
 
 **How long does the import take?**  
 To import 100 families and 100 individuals takes around 12 minutes.  
