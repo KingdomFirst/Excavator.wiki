@@ -253,6 +253,15 @@ Yes - as long as each import batch has unique FamilyIds and PersonIds.  Excavato
 Do not import only the Family.csv file by itself.  There is no way you can add people to the family groups later.  
 You can import the Individual.csv file by itself.  This will add a family group with the family name in the Individual.csv file but the family will have no campus links and no addresses.
 
+**How can a flag a person that I need to follow up after the import?**
+If you want to flag a person or family for follow up action after the import you could do this:
+
+1. Add these columns to your Individual.csv file: ActionRequired, ActionRequiredComment.  
+2. Set ActionRequired to Yes and add an appropriate comment to those individuals that you need to follow up.  
+3. Optional: After import allocate the ActionRequired and ActionRequiredComment Person Attributes to an appropriate Attribute Category (e.g. Data Integrity).  
+4. Set up a data view to select Individuals where ActionRequired is equal to Yes.  
+5. Create a report based on this data view listing the ActionRequiredComment.  
+
 ## <a name="Bugs"></a>How to Report Bugs or Make Enhancement Requests
 
 If something goes wrong you can log an issue by following these steps:
