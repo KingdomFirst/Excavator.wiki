@@ -204,10 +204,11 @@ TODO: Insert pic: ExcavatorCSV-4.jpg  - a pic of a successful import.
 
 ## <a name="Notes"></a>Import Notes & Tips
 
-After Import you will need to allocate added Person Attributes to Attribute Categories in order to display them.  All new Person Attributes are imported with no allocated Attribute Category.
+After Import you will need to allocate added Person Attributes to Attribute Categories in order to display them.  All new Person Attributes added by Excavator as a part of the import process are added with no allocated Attribute Category.
 
 > **Hint:** 
 > Follow these steps to set up Rock to show Extended Attributes at the bottom of the Person Edit Page (Edit Individual):  
+>
 > 1. Open an Edit Person page.  
 > 2. Open Page Zones.  
 > 3. Expand the Page Blocks for the Main page zone.  
@@ -223,25 +224,25 @@ After Import you will need to allocate added Person Attributes to Attribute Cate
 Follow these steps to check that Rock is loaded with all the defined values you need:  
 TODO: add instructions
 
-**How long does the import take?**
+**How long does the import take?**  
 To import 100 families and 100 individuals takes around 12 minutes.
 
-**Can I run multiple imports?**
+**Can I run multiple imports?**  
 Yes - as long as each import batch has unique FamilyIds and PersonIds.  Excavator will abort with an error if it encounters a FamilyId that has already been imported.
 
 >If you do need to run imports at a later date...
 >
->**How can I check if I have already added this family or this person?**
+>**How can I check if I have already added this family or this person?**  
 >Follow these steps to check if you have already added a family or a person.  Note this checking is only based on FamilyId and PersonId.
 >
->How to check if any of your PersonId's already exist in your db.
->Run the SQL:
+>How to check if any of your PersonId's already exist in your db.  
+>Run the SQL:  
 >
 >   select foreignid,nickname,surname from person where foreignid is not null order by foreignid
 >
 >Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between PersonId and foreignid.  If you find a match - this PersonID already exsts in your database.  This person will not be added to the database again.
 >
->How to check if any of your FamilyId's already exist in your db.
+>How to check if any of your FamilyId's already exist in your db.  
 >Run the SQL:
 >
 >    select foreignid,name from [group] where grouptypeid=10 and foreignid is not null order by foreignid
