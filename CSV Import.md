@@ -53,6 +53,29 @@ TODO: Make sure the list of Defined Types is complete throughout.
 * The CSV file must use "," as the separator.  If you have fields that contain a ",", then the field content must be enclosed in quotes, e.g. "Flat 1, This Street".  
 * Pre-defined attributes have a set of values in Rock.  If you have additional values in your data, you should add them to the default list **before** starting the import.  
 >This applies to Prefix (Title), Suffix, Marital Status, Connection Status, Record Status, School, State, Country and Campus.
+
+>**Hint:** You can run the following SQL commands to confirm that Rock is loaded with all the defined values you need:  
+>
+>For Campus:
+>select * from campus;
+>
+>For all the others:
+select * from definedvalue where definedtypeid = {ID} order by [order];
+>
+>Replace {ID} with one of these IDs:
+>
+>| Use this ID | to get a list of 
+>|:------:|-------------------------------------|
+>| 2 | Record Status  
+>| 3 | Inactive Record Reason
+>| 4 | Connection Status
+>| 5 | Title (Prefix)
+>| 6 | Suffix  
+>| 7 | Marital Status  
+>| 28 | Address State 
+>| 34 | School
+>| 45 | Countries  
+
 * Custom attributes will be added to the appropriate person.  If the person attribute does not exist, it will be created with the column header name (e.g. 'MyNewAttribute', or 'My New Attribute').
 * FamilyId must be a unique for each family.  
 * PersonId must be a unique for each individual.
@@ -121,7 +144,7 @@ The maximum number of columns in the Individual.csv file is 131.
 
 >**Hint:** If you would prefer to save the notes fields (GeneralNote, MedicalNote, SecurityNote) as Person Attributes, not as Timeline notes, then use Person Attribute columns with different names.  For example, to add a medical note field that you can view in Extended Attributes and display in the Childhood Information group, than add a column named something different, like 'Note-Medical.'  This will then be saved as a Person Attribute which you can allocate to the Childhood Information group.  
 
-**What if you don't use one of the Person Attributes that are included in the Individual.csv file, like 'FormerName' or 'SalvationDate'?**  
+**What if I don't use one of the Person Attributes that are included in the Individual.csv file, like 'FormerName' or 'SalvationDate'?**  
 That's fine: just leave that column empty and the attribute will not be created.
 
 ## <a name="FamilyInformation"></a>How to Prepare Family Information
@@ -228,8 +251,8 @@ After Import you will need to allocate added Person Attributes to Attribute Cate
 >10. Click Save and refresh the page.  
 >11. Repeat this process for as many of the Attribute Categories you want to display on the Edit Person page.  
 
-Follow these steps to check that Rock is loaded with all the defined values you need:  
-TODO: add instructions
+
+
 
 **How long does the import take?**  
 To import 100 families and 100 individuals takes around 12 minutes.
