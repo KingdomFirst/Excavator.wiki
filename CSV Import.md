@@ -107,7 +107,7 @@ The **Individual.csv** file should have the following columns:
 |**ConnectionStatus** | string |Rock Defined Type - Connection Status. (Visitor, Member, Attendee, etc.)  |
 |**RecordStatus** | string |Rock Defined Type: Record Status (Active, Inactive).   |
 |**IsDeceased** | string |(Yes/No/blank).  If Yes then RecordStatus will be set to Inactive.  |
-|**CreatedDate** | string |Parses to date. If not set then the date of import will be used.  **Note:** This will impact Rock's Length of Attendance badge values (how long someone has been at your church.  |
+|**CreatedDate** | string |Parses to date. If not set then the date of import will be used.  |
 |**HomePhone** | string ||
 |**MobilePhone** | string ||  
 |**WorkPhone** | string || 
@@ -123,7 +123,7 @@ The **Individual.csv** file should have the following columns:
 |**SalvationDate** | string |Parses to date.|
 |**BaptismDate** | string |Parses to date.|  
 |**AnniversaryDate** | string |Parses to date.|  
-|**FirstVisit** | string |Parses to date.|  
+|**FirstVisit** | string |Parses to date.  **Note:** This date is used by the 'Attendance Duration' badge. |  
 |**PreviousChurch** | string |Person Attribute.  |
 |**Occupation** | string |Person Attribute: Position.  |
 |**Employer** | string |Person Attribute.  |
@@ -140,7 +140,7 @@ You may add up another 89 columns of your own Person Attributes after the Twitte
 Excavator will not set up any new Person Attributes if there are no values in any of the rows for that column.
 
 The maximum number of columns in the Individual.csv file is 131.  
-*** ?? Is this correct? 
+*** ?? Is this correct? ***
 
 >**Hint:** If you would prefer to save the notes fields (GeneralNote, MedicalNote, SecurityNote) as Person Attributes, not as Timeline notes, then use Person Attribute columns with different names.  For example, to add a medical note field that you can view in Extended Attributes and display in the Childhood Information group, than add a column named something different, like 'Note-Medical.'  This will then be saved as a Person Attribute which you can allocate to the Childhood Information group.  
 
