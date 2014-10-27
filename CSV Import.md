@@ -3,8 +3,8 @@
 EXCAVATOR.CSV STATUS: Beta.  
 DOC ﻿STATUS: Draft 
 
-TODO: Proofread for accuracy.
-TODO: Saves pics to githubuser.
+TODO: Proofread for accuracy.  
+TODO: Saves pics to githubuser.  
 TODO: Confirm the 'How to download' is the actual way to download Excavator.CSV.
 
 https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-Import.jpg
@@ -14,7 +14,7 @@ This documentation applies to the import of data into Rock using CSV (comma sepa
 
 ## Links
 [**What's Currently Supported?**](#WhatIsSupported)  
-[**What's In Development?**](#WhatIsInDevelopment)
+[**What's In Development?**](#WhatIsInDevelopment) 
 [**What Won't Be Covered?**](#WhatWontBeCovered)  
 [**General Import Rules**](#GeneralImportRules)  
 [**How to Prepare Individual Information**](#IndividualInformation)  
@@ -27,7 +27,7 @@ This documentation applies to the import of data into Rock using CSV (comma sepa
 - [Sample Family.csv](https://github.com/NewSpring/Excavator/blob/master/Excavator.CSV/Family.csv)
 
 ## <a name="WhatIsSupported"></a>What's Currently Supported?
-Excavator CSV currently supports the following:  
+Excavator.CSV currently supports the following:  
 - Individual data  
 - Custom attributes for individuals  
 - Family relationships  
