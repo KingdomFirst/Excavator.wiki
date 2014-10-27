@@ -4,7 +4,7 @@ TODO: Proofread for accuracy.
 TODO: Saves pics to githubuser.  
 TODO: Confirm the 'How to download' is the actual way to download Excavator.CSV.
 
-https://raw.githubusercontent.com/wiki/NewSpring/images/ImportIcon.jpg
+https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/ImportIcon.jpg
 
 ## Intro  
 This documentation applies to the import of data into Rock using CSV (comma separated value) files.  These are text files where columns of data are separated by commas.  These files can be prepared in Excel, and saved in CSV format, or they can be prepared in any text editor.
@@ -187,7 +187,7 @@ Follow these steps to import your files:
 1. Prepare your **Family.csv** and **Individual.csv** files ready for import.
 
 2. Run **Excavator.exe**.  
-https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-FrontPage.jpg  
+https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/FrontPage.jpg  
 > **Hint:** Make sure you don't have the import files open when you try to run Excavator - you will get an error message if you do.
 
 3. Make sure 'CSV' download is selected.
@@ -195,24 +195,24 @@ https://raw.githubusercontent.com/wiki/NewSpring/imageInWiki/ExcavatorCSV-FrontP
 4. Click **Upload**.  Select your files for import and click Open.  You should get a green message, "Successfully read import file."
 
 5. Click **Connect**.  This will open a dialog box where you specify the connection details for your database.  Enter the address of your database (e.g. rockrms.com, or localhost), the name of your database, and a user name and password to access the database. Click OK.  If a connect can be established you will be given a green message saying 'Successfully connected to the Rock database.'  
-https://raw.githubusercontent.com/wiki/NewSpring/images/SQLConnection.jpg
+https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/SQLConnection.jpg
   
 5. Click Next.
 
 6. You can preview your data if you want to.  Click Next.  
-https://raw.githubusercontent.com/wiki/NewSpring/images/Preview.jpg
+https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/Preview.jpg
 
 7. Enter the User who will be running the import - e.g. Admin.
 
 8. Copy the PasswordKey and PasswordEncryption values from your web.config file in the root of your web site.  Do not include quotes.   
-https://raw.githubusercontent.com/wiki/NewSpring/images/ImportConfig.jpg
+https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/ImportConfig.jpg
 
 9. Click Next.  This will start the import.
 
 10. If something goes wrong an error message will be displayed.  The error message will be copied to a log file in the Log subdirectory where you installed Excavator.exe.  Click the 'OK' at the bottom of the error message to close the error screen.  If an error occurs like this then NO changes will be made to your database: the source or the cause of the error will need to be fixed in order to proceed.  
 
 11. If all goes well, you will see a screen like this:  
-https://raw.githubusercontent.com/wiki/NewSpring/images/Success.jpg
+https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/Success.jpg
 
 12. Click Close.
 
