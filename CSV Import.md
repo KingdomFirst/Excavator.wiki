@@ -276,19 +276,17 @@ Yes.  Just make sure you are using unique FamilyIds and PersonIds.
 
 >**WARNING!**: This currently fails and will be fixed soon.
 
-***How can I check if I have already added this family or this person?***
+**How can I check if I have already added this family or this person?**
 
-Follow these steps to check if you have already added a family or a person.  Note this checking is only based on FamilyId and PersonId.
+Follow these steps to check if you have already added a family or a person in a previous import.  Note this checking is only based on FamilyId and PersonId.
 
-Check if any of your PersonId's already exist in your db.  
-Run the SQL:  
+To check if any of your PersonId's already exist in your db run the SQL:  
 
  >   select foreignid,nickname,surname from person where foreignid is not null order by foreignid
 
 Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between PersonId and foreignid.  If you find a match - this PersonID already exsts in your database.  
 
-Check if any of your FamilyId's already exist in your db.  
-Run the SQL:
+To check if any of your FamilyId's already exist in your db run the SQL:
 
  >   select foreignid,name from [group] where grouptypeid=10 and foreignid is not null order by foreignid
 
