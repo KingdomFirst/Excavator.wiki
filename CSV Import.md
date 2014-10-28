@@ -249,7 +249,7 @@ This is a matter of personal choice.  Here are some things to consider:
 * The downside of not bringing it over is feeling like a big church whenever someone makes a return visit.  They think, "I already did this" when we want them to feel welcomed and remembered.  
 * Here is someone else's experience: *"We went through the process of culling our data and ultimately we decided to bring it all over.  We have about 10 years worth of person data and Rock enables us to easily deactivate people or assign an inactive status.  Plus there's no extra cost per person like there is with other systems."*
 
-**How can I create unique FamilyIds and IndividualIds?** 
+**How can I create unique FamilyIds and IndividualIds?**  
 Here are some hints on generating unique FamilyIds and PersonIds, if you don't have unique values in your data already.  Copy these formulas all the way down the Id columns.
 
 * FamilyId generation: =IF(B4<>B3,A3+1,A3) 
