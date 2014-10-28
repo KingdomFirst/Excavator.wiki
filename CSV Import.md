@@ -244,7 +244,7 @@ Follow these steps to import your files:
 
 12. Click Close.
 
-## <a name="Notes"></a>Import Notes & Tips
+## <a name="Notes"></a>FAQ and Hints
 
 **Should I cull my data before I bring it across, or just bring over everybody?**  
 
