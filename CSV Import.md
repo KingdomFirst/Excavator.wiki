@@ -194,15 +194,17 @@ Follow these steps to import your files:
 
 4. Click **Upload**.  Select your files for import and click Open.  You should get a green message, "Successfully read import file."
 
-5. Click **Connect**.  This will open a dialog box where you specify the connection details for your database.  Enter the address of your database (e.g. rockrms.com, or localhost), the name of your database, and a user name and password to access the database. Click OK.  If a connect can be established you will be given a green message saying 'Successfully connected to the Rock database.'  
+5. Click **Connect**.  This will open a dialog box where you specify the connection details for your database.  Enter the address of your database (e.g. http://rock.rocksolidchurchdemo.com or localhost), the name of your database, and a user name and password to access the database. Click OK.  (Give the connection a couple of seconds before you click OK to allow the database connection to be established.)  
+  
+If a connection can be established you will be given a green message saying 'Successfully connected to the Rock database.'  
 ![](https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/SQLConnection.jpg)
   
 5. Click Next.
 
-6. You can preview your data if you want to.  Click Next.  
+6. You can preview the structure of your data by viewing the first row of the import tables you have selected.  Click Next.  
 ![](https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/Preview.jpg)
 
-7. Enter the User who will be running the import - e.g. Admin.
+7. Enter the Rock User who will be running the import - e.g. 'Admin', or you might want to set up a specific 'Import' user.
 
 8. Copy the PasswordKey and PasswordEncryption values from your web.config file in the root of your web site.  Do not include quotes.   
 ![](https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/ImportConfig.jpg)
