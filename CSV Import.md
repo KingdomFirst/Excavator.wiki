@@ -242,6 +242,7 @@ Follow these steps to import your files:
 ## <a name="Notes"></a>Import Notes & Tips
 
 **Should I cull my data before I bring it across, or just bring over everybody?**  
+
 This is a matter of personal choice.  Here are some things to consider:  
 * You could just bring over everybody if you're in a hurry to get going, then either make unwanted people inactive, or merge them to a 'TO DELETE' person to get rid of them.  
 * It is much quicker to purge your data in a spreadsheet.  
@@ -250,6 +251,7 @@ This is a matter of personal choice.  Here are some things to consider:
 * Here is someone else's experience: *"We went through the process of culling our data and ultimately we decided to bring it all over.  We have about 10 years worth of person data and Rock enables us to easily deactivate people or assign an inactive status.  Plus there's no extra cost per person like there is with other systems."*
 
 **How can I create unique FamilyIds and IndividualIds?**  
+
 Here are some hints on generating unique FamilyIds and PersonIds, if you don't have unique values in your data already.  Copy these formulas all the way down the Id columns.
 
 * FamilyId generation: =IF(B4<>B3,A3+1,A3) 
@@ -258,32 +260,39 @@ Here are some hints on generating unique FamilyIds and PersonIds, if you don't h
 >**Hint**: In Excel you can use VLOOKUP to check for matching FamilIds and FamilyNames between the Family and Individual worksheets.
 
 **How long does the import take?**  
+
 To import 100 families and 100 individuals takes around 12 minutes.  
 
 **Can I run multiple imports?**  
+
 Yes - as long as each import batch has unique FamilyIds and PersonIds.
 
 * The import should not fail if it doesn't have anything to import. It will just report back to the main UI and display complete.
 * Imports won't fail when you have a duplicate FamilyID or PersonID. Instead the duplicate ID will be skipped.
 
->**Hint:** If you do need to run imports at a later date...
->
->**How can I check if I have already added this family or this person?**  
->Follow these steps to check if you have already added a family or a person.  Note this checking is only based on FamilyId and PersonId.
->
->Check if any of your PersonId's already exist in your db.  
->Run the SQL:  
->
-> >   select foreignid,nickname,surname from person where foreignid is not null order by foreignid
->
->Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between PersonId and foreignid.  If you find a match - this PersonID already exsts in your database.  
->
->Check if any of your FamilyId's already exist in your db.  
->Run the SQL:
->
-> >   select foreignid,name from [group] where grouptypeid=10 and foreignid is not null order by foreignid
->
->Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between FamilyId and foreignid.  If you find a match - this FamilyId already exists in your database.  
+**Can I run another import at a later date?**  
+
+Yes.  Just make sure you are using unique FamilyIds and PersonIds.
+
+>**WARNING!**: This currently fails and will be fixed soon.
+
+***How can I check if I have already added this family or this person?***
+
+Follow these steps to check if you have already added a family or a person.  Note this checking is only based on FamilyId and PersonId.
+
+Check if any of your PersonId's already exist in your db.  
+Run the SQL:  
+
+ >   select foreignid,nickname,surname from person where foreignid is not null order by foreignid
+
+Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between PersonId and foreignid.  If you find a match - this PersonID already exsts in your database.  
+
+Check if any of your FamilyId's already exist in your db.  
+Run the SQL:
+
+ >   select foreignid,name from [group] where grouptypeid=10 and foreignid is not null order by foreignid
+
+Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between FamilyId and foreignid.  If you find a match - this FamilyId already exists in your database.  
 
 **Can I import only the Family.csv file, or only the Individual.csv file?**  
 
@@ -294,6 +303,7 @@ You can import the Individual.csv file by itself.  This will look for a pre-exis
 >**Note:** Import uses the FamilyName from the Individual.csv file if you are importing both Family.csv and Individual.csv at the same time.
 
 **How can I flag a person that I need to follow up after the import?**  
+
 If you want to flag a person or family for follow up action after the import you could do this:
 
 1. Add these columns to your Individual.csv file: ActionRequired, ActionRequiredComment.  
@@ -303,9 +313,11 @@ If you want to flag a person or family for follow up action after the import you
 5. Create a report based on this data view listing the ActionRequiredComment.  
 
 **How can I import dates to Person Attributes?**  
+
 Dates are imported, parsed to the YYYY-MM-DD format, then stored as text fields.  You can change the format and behavior of a date Person Attribute by changing it's type from 'Text' to 'Date' after the import.
 
 **How can I import lists?**  
+
 Follow these steps if you want to import lists of values.  For example:  
 T-shirt size: Small,Medium,Large,XLarge  
 Favorite t-shirt color: Red,Blue,Green,White,Black  
@@ -324,6 +336,7 @@ Now, whenever you edit this person's extended attributes you will have a drop do
 >* If you are importing lists of multi-select values, e.g. "Red,Blue" (this person's favorite T-shirt colors are red AND blue), or "Has done course 1,Has done course 2", then make sure there is no space after the comma.  I.e. don't do this: "Red, Blue" (note the space after the comma).  
 
 **Why can't I see the Person Attributes values I've imported?**  
+
 After Import you will need to allocate added Person Attributes to Attribute Categories in order to display them.  All new Person Attributes added by Excavator as a part of the import process are added with no allocated Attribute Category.
 
 >**Hint:** 
@@ -340,9 +353,6 @@ After Import you will need to allocate added Person Attributes to Attribute Cate
 >9. Select the Category of attribute values you want to display.  
 >10. Click Save and refresh the page.  
 >11. Repeat this process for as many of the Attribute Categories you want to display on the Edit Person page.  
-
-
-
 
 ## <a name="Bugs"></a>How to Report Bugs or Make Enhancement Requests
 
