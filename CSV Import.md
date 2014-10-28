@@ -1,9 +1,6 @@
-﻿**Checked out to ElimAdmin.**
-
 DOC ﻿STATUS: Final Draft 
 
 TODO: Proofread for accuracy.  
-TODO: Saves pics to githubuser.  
 TODO: Confirm the 'How to download' is the actual way to download Excavator.CSV.
 
 ![](https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/ImportIcon.jpg)
