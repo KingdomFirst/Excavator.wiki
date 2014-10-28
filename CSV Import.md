@@ -272,6 +272,14 @@ No, but they will process faster if they are sorted by FamilyId.
 
 To import 100 families and 100 individuals takes around 12 minutes.  
 
+**The import program doesn't look like it's doing anything.  Is it still working?**  
+
+Yes - just be patient.  The import process takes a little time.  You will get a message every 500 Individual's processed.  And you will get a process completed message at the end.
+
+**How can I abort the import?**  
+
+Close the Import windows by clicking the close window [X] button.     
+
 **Can I run multiple imports?**  
 
 Yes - as long as each import batch has unique FamilyIds and PersonIds.
