@@ -202,6 +202,9 @@ Follow these steps to download and install the Excavator:
 
 You are now ready to Excavate!
 
+>**Warning!**
+>Remember to take a backup of your database before you run Excavator.  Then you'll be able to recover if anything goes wrong during your import.
+
 Follow these steps to import your files:
 
 1. Prepare your **Family.csv** and **Individual.csv** files ready for import.
@@ -217,12 +220,12 @@ Follow these steps to import your files:
 5. Click **Connect**.  This will open a dialog box where you specify the connection details for your database.  Enter the address of your database (e.g. http://rock.rocksolidchurchdemo.com or localhost), the name of your database, and a user name and password to access the database. Click OK.  (Give the connection a couple of seconds before you click OK to allow the database connection to be established.)  If a connection can be established you will be given a green message saying 'Successfully connected to the Rock database.'  
 ![](https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/SQLConnection.jpg)
   
-5. Click Next.
+5. Click Ok.
 
 6. You can preview the structure of your data by viewing the first row of the import tables you have selected.  Click Next.  
 ![](https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/Preview.jpg)
 
-7. Enter the Rock User who will be running the import - e.g. 'Admin', or you might want to set up a specific 'Import' user.
+7. Enter the Rock User who will be running the import. The default user is Admin but if you want a specific import user to be tied to the imported records (for later reporting purposes) you should create this user in Rock beforehand. 
 
 8. Copy the PasswordKey and PasswordEncryption values from your web.config file in the root of your web site.  Do not include quotes.   
 ![](https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/ImportConfig.jpg)
@@ -246,11 +249,22 @@ This is a matter of personal choice.  Here are some things to consider:
 * The downside of not bringing it over is feeling like a big church whenever someone makes a return visit.  They think, "I already did this" when we want them to feel welcomed and remembered.  
 * Here is someone else's experience: *"We went through the process of culling our data and ultimately we decided to bring it all over.  We have about 10 years worth of person data and Rock enables us to easily deactivate people or assign an inactive status.  Plus there's no extra cost per person like there is with other systems."*
 
+**How can I create unique FamilyIDs and IndividualIDs?
+Here are some hints on generating unique FamilyIDs and PersonIDs, if you don't have unique values in your data already.  Copy these formulas all the way down the Id columns.
+
+* FamilyId generation: =IF(B4<>B3,A3+1,A3) 
+* PersonId generation: =ROW()-1 
+
+>**Hint**: In Excel you can use VLOOKUP to check for matching FamilIds and FamilyNames between the Family and Individual worksheets.
+
 **How long does the import take?**  
 To import 100 families and 100 individuals takes around 12 minutes.  
 
 **Can I run multiple imports?**  
-Yes - as long as each import batch has unique FamilyIds and PersonIds.  Excavator will abort with an error if it encounters a FamilyId that has already been imported.
+Yes - as long as each import batch has unique FamilyIds and PersonIds.
+
+* The import should not fail if it doesn't have anything to import. It will just report back to the main UI and display complete.
+* Imports won't fail when you have a duplicate FamilyID or PersonID. Instead the duplicate ID will be skipped.
 
 >**Hint:** If you do need to run imports at a later date...
 >
@@ -272,8 +286,12 @@ Yes - as long as each import batch has unique FamilyIds and PersonIds.  Excavato
 >Export the output to a new worksheet in Excel.  Use VLOOKUP to look for matches between FamilyId and foreignid.  If you find a match - this FamilyId already exists in your database.  
 
 **Can I import only the Family.csv file, or only the Individual.csv file?**  
-Do not import only the Family.csv file by itself.  There is no way you can add people to the family groups later.  
-You can import the Individual.csv file by itself.  This will add a family group with the family name in the Individual.csv file but the family will have no campus links and no addresses.
+
+You can import the Family.csv by itself, as long as you match the FamilyID's to the FamilyIDs you use in the Individual.csv you are going to import. The Individual import looks for a pre-existing FamilyID to add people to before creating a new one.
+
+You can import the Individual.csv file by itself.  This will look for a pre-existing Family group with a matching FamilyID.  If it finds one, it will add individuals to this family.  If it doesn't find an existing family it create a new family group with the family name in the Individual.csv file.  If you import Individual.csv *first* or *only* then Family groups will be created, but the family will have no campus links and no addresses.
+
+>**Note:** Import uses the FamilyName from the Individual.csv file if you are importing both Family.csv and Individual.csv at the same time.
 
 **How can I flag a person that I need to follow up after the import?**  
 If you want to flag a person or family for follow up action after the import you could do this:
