@@ -48,13 +48,15 @@ The following general import rules apply:
 * The CSV file must use "," as the separator.  If you have fields that contain a ",", then the field content must be enclosed in quotes, e.g. "Flat 1, This Street".  
 * FamilyId must be unique for each family.  
 * PersonId must be unique for each individual.
+* The FamilyName from the Individual.csv file will be used when setting up the family, unless you are just importing the Family.csv file.
 * Dates can be formatted as MM/DD/YYYY or MM/DD/YY, but we recommend using the standard [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) format: YYYY-MM-DD.  
 * Defined Types should be set-up prior to import. (See **How to set up Defined Types** below.)
 * Custom attributes will be added to the appropriate person.  If the person attribute does not exist, it will be created with the column header name (e.g. 'MyNewAttribute', or 'My New Attribute').
 
 ####How to set up Defined Types
 
-* Defined Types are pre-defined attributes that have a limited set of options in Rock. For example - Marital Status can be 'Single', 'Married' etc.  
+Defined Types are pre-defined attributes that have a limited set of options in Rock. For example - Marital Status can be 'Single', 'Married' etc.  Here are some guidelines for setting up defined types.  
+  
 * If you have additional values in your data for defined types, you should add them to the default list **before** starting the import.  
 * Excavator will add any values that do not already exist in any of the lists - but it is good practice for you to know that you have all the values you want.  
 * The list of Defined Types used in Excavator.CSV is: Prefix (Title), Suffix, Marital Status, Connection Status, Record Status, School, State, Country and Campuses.
