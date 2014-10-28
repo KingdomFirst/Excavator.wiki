@@ -19,8 +19,9 @@ This documentation applies to the import of data into Rock using comma separated
 [**How to Prepare Individual Information**](#IndividualInformation)  
 [**How to Prepare Family Information**](#FamilyInformation)  
 [**How To Import Your Files**](#HowTo)  
-[**Import Preparation Notes & Tips**](#Notes)  
+[**FAQ and Hints**](#Notes)  
 [**How to Report Bugs or Make Enhancement Requests**](#Bugs)
+[**Known Issues**](#Issues)  
 
 - [Sample Individual.csv](https://github.com/NewSpring/Excavator/blob/master/Excavator.CSV/Individual.csv)
 - [Sample Family.csv](https://github.com/NewSpring/Excavator/blob/master/Excavator.CSV/Family.csv)
@@ -105,14 +106,14 @@ The **Individual.csv** file should have the following columns:
 
 |Column  | Type  | Comment |
 |---------------|--------|-----------------------------------------------------------------------------|
-|**FamilyId** | string | Mandatory.  Must be unique for each family.  |
+|**FamilyId** | string |**Mandatory.**  Must be unique for each family.  |
 |**FamilyName** | string |Used to set the Family Group name.  |
-|**PersonId** | string |Mandatory.  Must be unique.  |
+|**PersonId** | string |**Mandatory.**  Must be unique.  |
 |**Prefix** | string  |Rock Defined Type: Title (Mr., Mrs. etc). Punctuation will be ignored: Mr and Mr. are treated the same.  |
-|**FirstName** | string |Mandatory.  |
+|**FirstName** | string | |
 |**NickName** | string |The Rock Nickname.  Will default to FirstName if no NickName is given.  |
 |**MiddleName** | string |
-|**LastName** | string |Mandatory.  |
+|**LastName** | string | |
 |**Suffix** | string |Rock Defined Type: Suffix (Sr., Jr., etc.).  |
 |**FormerName** | string |Person Attribute: FormerName.  |
 |**FamilyRole** | string |Either 'Adult' or 'Child'. |
@@ -128,7 +129,7 @@ The **Individual.csv** file should have the following columns:
 |**Email** |string || 
 |**SecondaryEmail** | string |Person Attribute.  |
 |**IsEmailActive** | string |(Yes, No, blank).  Set's the Email Active flag for Email.   Defaults to 'Yes' (Email Active) if not set.  |
-|**Allow Bulk Email?** | string |(Yes, No, blank). Set's the Person's Email Preference setting to Email Allowed (Yes), or No Mass Emails (No).  Defaults to 'Yes' (Email Allowed) if not set.  |
+|**Allow Bulk Email?** | string |(Yes, No, blank). Set's the Person's Email Preference setting to Email Allowed (Yes), or No Mass Emails (No).  |
 |**Gender** | string |m/male f/female - not case sensitive.  |
 |**Age** | string |Not used.  |
 |**DateOfBirth** | string |Parses to date.|
@@ -147,6 +148,8 @@ The **Individual.csv** file should have the following columns:
 |**Facebook** | string |Person Attribute.  |
 |**Instagram** | string |Person Attribute.  |
 |**Twitter** | string |Person Attribute.  |
+
+The only **mandatory** fields are FamilyId and PersonId.  You could leave all the other columns blank (but that wouldn't make a lot of sense).  
 
 You may add up another 89 columns of your own Person Attributes after the Twitter column.  These attributes will be added if they are not already set up.  
 
@@ -169,8 +172,8 @@ The **Family.csv** file should have these columns:
 
 |Column  | Type  | Comment |
 |---------------|--------|-----------------------------------------------------------------------------|
-|**FamilyId** | string |Mandatory.  Must be unique.   |
-|**FamilyName** | string |Mandatory. |  
+|**FamilyId** | string |**Mandatory.**  Must be unique.   |
+|**FamilyName** | string | |  
 |**Campus** | string |Must be a valid Rock Campus, e.g. Main Campus. You can use the Campus name (Main Campus) or the Campus code (MAIN).  |
 |**Address** | string || 
 |**Address2** | string ||  
@@ -185,7 +188,9 @@ The **Family.csv** file should have these columns:
 |**SecondaryZipCode** | string ||
 |**SecondaryCountry** | string | Rock Define Type: Countries.   Use the country code not the country name, e.g. US not United States.  |
 
-**Note:** The primary address will be loaded with an address type of 'Home.'  The secondary address will be loaded with an address type of 'Work.'  The 'Mailing' and 'Location' flags will be turned on for both addresses.  
+The only **mandatory** field is FamilyId.  You could leave all the other columns blank (but that wouldn't make a lot of sense).  
+
+The primary address will be loaded with an address type of 'Home.'  The secondary address will be loaded with an address type of 'Work.'  The 'Mailing' and 'Location' flags will be turned on for both addresses.  
 
 ## <a name="HowTo"></a>How To Import Your Files
 
@@ -357,3 +362,9 @@ After Import you will need to allocate added Person Attributes to Attribute Cate
 If something goes wrong you can log an issue [here](https://github.com/NewSpring/Excavator/issues).
 
 You can log an enhancement request [here](https://github.com/NewSpring/Excavator/issues).
+
+## <a name="Issues"></a>Known Issues
+
+Watch [https://github.com/NewSpring/Excavator/issues](https://github.com/NewSpring/Excavator/issues) for a list of current issues.  Set the filter to "is:issue is:open csv is:title" to see only Excavator.CSV issues.
+
+
