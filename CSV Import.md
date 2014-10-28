@@ -13,7 +13,7 @@ This documentation applies to the import of data into Rock using comma separated
 
 ## Links
 [**What's Currently Supported?**](#WhatIsSupported)  
-[**What's In Development?**](#WhatIsInDevelopment) 
+[**What's In Development?**](#WhatIsInDevelopment)  
 [**What Won't Be Covered?**](#WhatWontBeCovered)  
 [**General Import Rules**](#GeneralImportRules)  
 [**How to Prepare Individual Information**](#IndividualInformation)  
