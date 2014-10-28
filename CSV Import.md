@@ -20,7 +20,7 @@ This documentation applies to the import of data into Rock using comma separated
 [**How to Prepare Family Information**](#FamilyInformation)  
 [**How To Import Your Files**](#HowTo)  
 [**FAQ and Hints**](#Notes)  
-[**How to Report Bugs or Make Enhancement Requests**](#Bugs)
+[**How to Report Bugs or Request Enhancements**](#Bugs)  
 [**Known Issues**](#Issues)  
 
 - [Sample Individual.csv](https://github.com/NewSpring/Excavator/blob/master/Excavator.CSV/Individual.csv)
@@ -357,7 +357,7 @@ After Import you will need to allocate added Person Attributes to Attribute Cate
 >10. Click Save and refresh the page.  
 >11. Repeat this process for as many of the Attribute Categories you want to display on the Edit Person page.  
 
-## <a name="Bugs"></a>How to Report Bugs or Make Enhancement Requests
+## <a name="Bugs"></a>How to Report Bugs or Request Enhancements
 
 If something goes wrong you can log an issue [here](https://github.com/NewSpring/Excavator/issues).
 
