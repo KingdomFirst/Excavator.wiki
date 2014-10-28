@@ -36,7 +36,7 @@ Excavator.CSV currently supports the following:
 
 ## <a name="WhatIsInDevelopment"></a>What's In Development?
 
-Transactions (maybe).
+Transactions (maybe).  
 Bulk loading of Person Attributes post import (maybe).  
 
 ## <a name="WhatWontBeCovered"></a>What Won't Be Covered?
