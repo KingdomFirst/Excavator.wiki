@@ -1,4 +1,6 @@
-﻿DOC ﻿STATUS: Final Draft 
+﻿**Checked out to ElimAdmin.**
+
+DOC ﻿STATUS: Final Draft 
 
 TODO: Proofread for accuracy.  
 TODO: Saves pics to githubuser.  
@@ -212,9 +214,7 @@ Follow these steps to import your files:
 
 4. Click **Upload**.  Select your files for import and click Open.  You should get a green message, "Successfully read import file."
 
-5. Click **Connect**.  This will open a dialog box where you specify the connection details for your database.  Enter the address of your database (e.g. http://rock.rocksolidchurchdemo.com or localhost), the name of your database, and a user name and password to access the database. Click OK.  (Give the connection a couple of seconds before you click OK to allow the database connection to be established.)  
-  
-If a connection can be established you will be given a green message saying 'Successfully connected to the Rock database.'  
+5. Click **Connect**.  This will open a dialog box where you specify the connection details for your database.  Enter the address of your database (e.g. http://rock.rocksolidchurchdemo.com or localhost), the name of your database, and a user name and password to access the database. Click OK.  (Give the connection a couple of seconds before you click OK to allow the database connection to be established.)  If a connection can be established you will be given a green message saying 'Successfully connected to the Rock database.'  
 ![](https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/SQLConnection.jpg)
   
 5. Click Next.
