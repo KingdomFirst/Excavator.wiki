@@ -7,7 +7,7 @@ TODO: Confirm the 'How to download' is the actual way to download Excavator.CSV.
 ![](https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/ImportIcon.jpg)
 
 ## Intro  
-This documentation applies to the import of data into Rock using CSV (comma separated value) files.  These are text files where columns of data are separated by commas.  These files can be prepared in Excel, and saved in CSV format, or they can be prepared in any text editor.
+This documentation applies to the import of data into Rock using comma separated value (CSV) files.  These are text files where columns of data are separated by commas.  These files can be prepared in any text editor, or in any spreadsheet application that can write to the CSV format (including Excel, Open Office, Libre Office, Google Sheets). 
 
 ## Links
 [**What's Currently Supported?**](#WhatIsSupported)  
@@ -34,6 +34,7 @@ Excavator.CSV currently supports the following:
 ## <a name="WhatIsInDevelopment"></a>What's In Development?
 
 Transactions (maybe).
+Bulk loading of Person Attributes post import (maybe).  
 
 ## <a name="WhatWontBeCovered"></a>What Won't Be Covered?
 
@@ -45,10 +46,30 @@ The following general import rules apply:
 * Your CSV file must have a column header line.  
 * Columns must be in the exact order shown.  
 * The CSV file must use "," as the separator.  If you have fields that contain a ",", then the field content must be enclosed in quotes, e.g. "Flat 1, This Street".  
-* Pre-defined attributes have a set of values in Rock.  If you have additional values in your data, you should add them to the default list **before** starting the import.  
-This applies to Prefix (Title), Suffix, Marital Status, Connection Status, Record Status, School, State, Country and Campus.
+* FamilyId must be unique for each family.  
+* PersonId must be unique for each individual.
+* Dates can be formatted as MM/DD/YYYY or MM/DD/YY, but we recommend using the standard [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) format: YYYY-MM-DD.  
+* Defined Types should be set-up prior to import. (See **How to set up Defined Types** below.)
+* Custom attributes will be added to the appropriate person.  If the person attribute does not exist, it will be created with the column header name (e.g. 'MyNewAttribute', or 'My New Attribute').
 
->**Hint:** You can run the following SQL commands to confirm that Rock is loaded with all the defined values you need:  
+####How to set up Defined Types
+
+* Defined Types are pre-defined attributes that have a limited set of options in Rock. For example - Marital Status can be 'Single', 'Married' etc.  
+* If you have additional values in your data for defined types, you should add them to the default list **before** starting the import.  
+* Excavator will add any values that do not already exist in any of the lists - but it is good practice for you to know that you have all the values you want.  
+* The list of Defined Types used in Excavator.CSV is: Prefix (Title), Suffix, Marital Status, Connection Status, Record Status, School, State, Country and Campuses.
+
+>**Hint:** 
+>
+>You can use Rock to view and maintain Defined Types.  Navigate to Admin Tools, General Settings, **Campuses** or **Defined Types**.
+>
+>You can also go straight to the following URL:
+>
+>>http://rock.rocksolidchurchdemo.com/page/119?definedTypeId=3
+>
+>Change 'http://rock.rocksolidchurchdemo.com' to the address for your database.  Change '3' to the ID number from the defined type you want to view or maintain.  See the table below.
+>
+>Or you can run the following SQL commands to confirm that Rock is loaded with all the defined values you need:  
 >
 >For Campus:
 >>select * from campus;
@@ -69,11 +90,6 @@ This applies to Prefix (Title), Suffix, Marital Status, Connection Status, Recor
 >| 28 | Address State 
 >| 34 | School
 >| 45 | Countries  
-
-* Custom attributes will be added to the appropriate person.  If the person attribute does not exist, it will be created with the column header name (e.g. 'MyNewAttribute', or 'My New Attribute').
-* FamilyId must be unique for each family.  
-* PersonId must be unique for each individual.
-* Dates can be formatted as MM/DD/YYYY or MM/DD/YY, but we recommend using the standard [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) format: YYYY-MM-DD.  
 
 ## <a name="IndividualInformation"></a>How to Prepare Individual Information
 
