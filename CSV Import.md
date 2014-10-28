@@ -264,6 +264,10 @@ Here are some hints on generating unique FamilyIds and PersonIds, if you don't h
 
 >**Hint**: In Excel you can use VLOOKUP to check for matching FamilIds and FamilyNames between the Family and Individual worksheets.
 
+**Do my files need to be sorted in any particular order?**  
+
+No, but they will process faster if they are sorted by FamilyId. 
+
 **How long does the import take?**  
 
 To import 100 families and 100 individuals takes around 12 minutes.  
