@@ -302,6 +302,9 @@ If you want to flag a person or family for follow up action after the import you
 4. Set up a data view to select Individuals where ActionRequired is equal to Yes.  
 5. Create a report based on this data view listing the ActionRequiredComment.  
 
+**How can I import dates to Person Attributes?**  
+Dates are imported, parsed to the YYYY-MM-DD format, then stored as text fields.  You can change the format and behavior of a date Person Attribute by changing it's type from 'Text' to 'Date' after the import.
+
 **How can I import lists?**  
 Follow these steps if you want to import lists of values.  For example:  
 T-shirt size: Small,Medium,Large,XLarge  
