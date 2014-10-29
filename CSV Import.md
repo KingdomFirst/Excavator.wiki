@@ -49,7 +49,7 @@ The following general import rules apply:
 * FamilyId must be unique for each family.  
 * PersonId must be unique for each individual.
 * The FamilyName from the Individual.csv file will be used when setting up the family, unless you are just importing the Family.csv file.
-* Dates can be formatted as MM/DD/YYYY or MM/DD/YY, but we recommend using the standard [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) format: YYYY-MM-DD.  
+* Dates can be formatted as MM/DD/YYYY or MM/DD/YY, but we recommend using the standard [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) format: YYYY-MM-DD.  (**Warning!** Date formats M/DD/YYYY will be ignored.)
 * Defined Types should be set-up prior to import. (See **How to set up Defined Types** below.)
 * Custom attributes will be added to the appropriate person.  If the person attribute does not exist, it will be created with the column header name (e.g. 'MyNewAttribute', or 'My New Attribute').
 
