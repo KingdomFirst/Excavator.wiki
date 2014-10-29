@@ -3,8 +3,6 @@ DOC ﻿STATUS: Final Draft
 TODO: Proofread for accuracy.  
 TODO: Confirm the 'How to download' is the actual way to download Excavator.CSV.
 
-![](https://raw.githubusercontent.com/wiki/NewSpring/excavator/images/ImportIcon.jpg)
-
 ## Intro  
 This documentation applies to the import of data into Rock using comma separated value (CSV) files.  These are text files where columns of data are separated by commas.  These files can be prepared in any text editor, or in any spreadsheet application that can write to the CSV format (including Excel, Open Office, Libre Office, Google Sheets). 
 
