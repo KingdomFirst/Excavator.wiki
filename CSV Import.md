@@ -49,7 +49,7 @@ The following general import rules apply:
 * FamilyId must be unique for each family.  
 * PersonId must be unique for each individual.
 * The FamilyName from the Individual.csv file will be used when setting up the family, unless you are just importing the Family.csv file.
-* Dates can be formatted as MM/DD/YYYY or MM/DD/YY, but we recommend using the standard [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) format: YYYY-MM-DD.  (**Warning!** Date formats M/DD/YYYY will be ignored.)
+* Dates can be formatted as MM/DD/YYYY or MM/DD/YY, but we recommend using the standard [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) format: YYYY-MM-DD.  Including leading zeros: 08/05/2010, not 8/05/2010. (**Warning!** See the section **WARNING! Excel, CSV Files and Date Formats** below.)
 * Defined Types should be set-up prior to import. (See **How to set up Defined Types** below.)
 * Custom attributes will be added to the appropriate person.  If the person attribute does not exist, it will be created with the column header name (e.g. 'MyNewAttribute', or 'My New Attribute').
 
@@ -92,6 +92,16 @@ Defined Types are pre-defined attributes that have a limited set of options in R
 >| 28 | Address State 
 >| 34 | School
 >| 45 | Countries  
+
+####**WARNING! Excel, CSV files and Date Formats**  
+
+When Excel opens a CSV file it parses anything that looks like as a date.  So if you open a CSV file that has a date that looks like this: "08/05/2010" or "2010-05-08" it will turn it into this: "8/5/2010".  So don't open your prepared CSV files in Excel and then save them again: this will screw up your date formatting.
+
+Instead - **use Excel to prepare your files and save them as Excel files (XLS or XLSX) until you are ready to import**.  This retains the date formatting.  When you are ready to import, save the files as CSV files.  The dates will be saved in the format you see on your screen - "08/05/2010" will be saved as "08/05/2010".  Then import the CSV file.  
+
+If you need to make changes - edit the XLS file and follow the same process - don't edit the CSV file.
+
+If you do need to edit a CSV file with dates in it then rename it to a .TXT file, open the file with Excel and, as a part of the file import steps, specify that all the date columns are Text, not Date and not General.  (Or use a different tool that doesn't reformat the dates.)
 
 ## <a name="IndividualInformation"></a>How to Prepare Individual Information
 
