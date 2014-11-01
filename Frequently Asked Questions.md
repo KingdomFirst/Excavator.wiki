@@ -1,11 +1,11 @@
-#How to extend Excavator to import with my [XYZ] ChMS database type?
+**How to extend Excavator to import with my [XYZ] ChMS database type?**  
 
-##<i>Simple version:</i><br>
+**<i>Simple version:</i>**<br>  
 1.  Download the zipped copy of Excavator from GitHub and rewrite the Excavator.Example project<br>
 2.  Build or copy the compiled library (Excavator.Example.dll) to Excavator\bin<br>
 3.  Run Excavator and select your new database component from the list on the first page<br>
 
-##<i>Advanced version:</i><br>
+**<i>Advanced version:</i>**<br>
 1.  Download the zipped copy of Excavator from GitHub <br>
 2.  Add a new Class Library that extends the base ExcavatorComponent class<br>
 3.  Add a reference to Excavator (from Solutions\Projects)<br>
