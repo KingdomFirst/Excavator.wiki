@@ -1,4 +1,4 @@
-**How to extend Excavator to import with my [XYZ] ChMS database type?**  
+**How can I extend Excavator to import from my [XYZ] ChMS database?**  
 
 **<i>Simple version:</i>**<br>  
 1.  Download the zipped copy of Excavator from GitHub and rewrite the Excavator.Example project<br>
